@@ -1219,6 +1219,24 @@
       "recommendation": "seo-audit-skill"
     },
     {
+      "slug": "AgriciDaniel/claude-blog",
+      "name": "claude-blog",
+      "url": "https://github.com/AgriciDaniel/claude-blog",
+      "capabilities": [
+        "blog-writing",
+        "content-seo",
+        "geo-ai-citation",
+        "fact-checking",
+        "editorial-review",
+        "multilingual-hreflang"
+      ],
+      "role": "reference-implementation",
+      "license": "MIT",
+      "readiness": "experimental",
+      "risk": "medium-credentials",
+      "recommendation": "content-marketing-skill"
+    },
+    {
       "slug": "TIGER-AI-Lab/WebsiteBench",
       "name": "WebsiteBench",
       "url": "https://github.com/TIGER-AI-Lab/WebsiteBench",
