@@ -2034,7 +2034,7 @@
     },
     {
       "slug": "TheAlgorithms/Python",
-      "name": "The Algorithms — Python",
+      "name": "The Algorithms \u2014 Python",
       "url": "https://github.com/TheAlgorithms/Python",
       "capabilities": [
         "algorithms",
@@ -2254,6 +2254,82 @@
       "readiness": "experimental",
       "risk": "low",
       "recommendation": "research-skill-pack"
+    },
+    {
+      "slug": "phone-harness/phone-harness",
+      "name": "Phone Harness",
+      "url": "https://github.com/phone-harness/phone-harness",
+      "capabilities": [
+        "phone-automation",
+        "agent-tooling",
+        "ios-android-control"
+      ],
+      "role": "tool",
+      "license": "MIT",
+      "readiness": "experimental",
+      "risk": "high-autonomy",
+      "recommendation": "phone-control-agent"
+    },
+    {
+      "slug": "mjmirza/app-store-compliance",
+      "name": "App Store Compliance Playbook",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "capabilities": [
+        "app-store-compliance",
+        "pre-submission-checks",
+        "rejection-patterns"
+      ],
+      "role": "tool",
+      "license": "unknown",
+      "readiness": "experimental",
+      "risk": "medium-license",
+      "recommendation": "app-review-preflight"
+    },
+    {
+      "slug": "ripienaar/free-for-dev",
+      "name": "free-for-dev",
+      "url": "https://github.com/ripienaar/free-for-dev",
+      "capabilities": [
+        "free-tiers",
+        "developer-resources",
+        "hosting-ci-email"
+      ],
+      "role": "tool",
+      "license": "unknown",
+      "readiness": "production",
+      "risk": "low",
+      "recommendation": "free-tier-directory"
+    },
+    {
+      "slug": "public-apis/public-apis",
+      "name": "Public APIs",
+      "url": "https://github.com/public-apis/public-apis",
+      "capabilities": [
+        "free-apis",
+        "api-directory",
+        "integration-resources"
+      ],
+      "role": "tool",
+      "license": "MIT",
+      "readiness": "production",
+      "risk": "low",
+      "recommendation": "api-directory"
+    },
+    {
+      "slug": "tjboudreaux/cc-skills-vc-fundraising",
+      "name": "VC Fundraising Toolkit",
+      "url": "https://github.com/tjboudreaux/cc-skills-vc-fundraising",
+      "capabilities": [
+        "fundraising",
+        "pitch-scoring",
+        "investor-prep",
+        "claude-skills"
+      ],
+      "role": "tool",
+      "license": "MIT",
+      "readiness": "experimental",
+      "risk": "low",
+      "recommendation": "fundraising-skill-pack"
     }
   ]
 }
