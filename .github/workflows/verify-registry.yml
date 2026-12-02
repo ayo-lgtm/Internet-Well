@@ -3,6 +3,7 @@ name: Verify Internet-Well
 on:
   push:
     paths:
+      - ".github/workflows/verify-registry.yml"
       - "registry/**"
       - "catalog/**"
       - "automation/**"
@@ -23,6 +24,7 @@ on:
       - "README.md"
   pull_request:
     paths:
+      - ".github/workflows/verify-registry.yml"
       - "registry/**"
       - "catalog/**"
       - "automation/**"
@@ -49,13 +51,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        id: checkout
       - name: Validate registry consistency, tier rules, and staleness
         run: python3 automation/verify_registry.py --max-age 90
+      # A stale catalog still fails this required job, but must not mask other checks.
       - name: Check generated registry index
+        if: ${{ !cancelled() && steps.checkout.outcome == 'success' }}
         run: python3 automation/build_index.py --check
       - name: Validate Founder OS structure and safety gates
+        if: ${{ !cancelled() && steps.checkout.outcome == 'success' }}
         run: python3 automation/verify_founder_os.py
       - name: Compile Python validators and engine
+        if: ${{ !cancelled() && steps.checkout.outcome == 'success' }}
         run: python3 -m py_compile automation/*.py
       - name: Run Founder OS engine regression tests
+        if: ${{ !cancelled() && steps.checkout.outcome == 'success' }}
         run: python3 -m unittest discover -s automation/tests -p 'test_*.py' -v

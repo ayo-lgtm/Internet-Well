@@ -76,7 +76,12 @@ CONCEPTS = {
 }
 HIGH_RISK_TERMS = {"legal", "finance", "trading", "security", "privacy", "healthcare", "authentication", "production"}
 REVIEW_TERMS = {"human review", "human-review", "qualified review", "competent review", "licensed counsel", "domain experts", "specialist review"}
-CATALOG_ROLES = {"production-tool", "platform", "framework", "reference-implementation", "agent-runtime", "research-tool", "first-party-fixture"}
+CATALOG_ROLES = {
+    "production-tool", "platform", "framework", "reference-implementation",
+    "agent-runtime", "research-tool", "first-party-fixture",
+    # Descriptive candidate roles are not approvals or permission to execute.
+    "tool", "benchmark", "protocol", "library", "dataset",
+}
 CATALOG_READINESS = {"production", "reference", "research", "experimental", "maintenance", "development"}
 
 
@@ -164,8 +169,8 @@ def validate_catalog(errors: list[str]) -> None:
             errors.append(f"catalog {repo['slug']}: invalid role {repo['role']}")
         if repo["readiness"] not in CATALOG_READINESS:
             errors.append(f"catalog {repo['slug']}: invalid readiness {repo['readiness']}")
-        if str(repo["risk"]).startswith("high") and repo["role"] == "production-tool" and repo["recommendation"].startswith("default"):
-            errors.append(f"catalog {repo['slug']}: high-risk tool cannot be an unrestricted default")
+        if str(repo["risk"]).startswith("high") and repo["recommendation"].startswith("default"):
+            errors.append(f"catalog {repo['slug']}: high-risk resource cannot be an unrestricted default")
 
 
 def validate_links(errors: list[str]) -> None:
