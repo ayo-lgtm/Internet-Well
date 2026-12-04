@@ -13,7 +13,7 @@ license: Apache-2.0
 score: 86
 confidence: medium
 tested: false
-last_verified: 2026-08-30
+last_verified: 2026-12-04
 ---
 
 # Style Dictionary — cross-platform token build system
@@ -35,6 +35,7 @@ for portions of the 2025.10 format `[M]`.
 - To run unreviewed third-party transforms or configuration from user input
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/style-dictionary/style-dictionary/blob/v5.5.2/LICENSE) · [upstream repository](https://github.com/style-dictionary/style-dictionary) · [upstream commit 2026-11-03](https://github.com/style-dictionary/style-dictionary/commit/795233d9bee6a7b5787d685d75d626df3399d24d).
 - Official repository moved from `amzn` to the Style Dictionary organization
   and remains Apache-2.0 `[V]`
 - Stable release v5.5.2 published 2026-08-19 `[V]`

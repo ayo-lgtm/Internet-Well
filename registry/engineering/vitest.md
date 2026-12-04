@@ -13,7 +13,7 @@ license: MIT
 score: 87
 confidence: high
 tested: true
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # Vitest — Vite-native JavaScript/TypeScript unit testing
@@ -31,6 +31,7 @@ TypeScript/ESM support, watch mode, coverage, and browser mode.
   Jest-plugin coupling may not repay migration effort
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/vitest-dev/vitest/blob/v4.1.10/LICENSE) · [upstream repository](https://github.com/vitest-dev/vitest) · [upstream commit 2026-12-04](https://github.com/vitest-dev/vitest/commit/194a504994d3bfec608aa0b8ecf632009a5d1e1f).
 - License MIT `[V]` — npm registry metadata for vitest 4.1.10 (2026-07-23)
 - Published 2026-07-06; frequent patch cadence `[V]` — npm history
 - Maintained by the Vitest team within the Vite/VoidZero ecosystem, multiple

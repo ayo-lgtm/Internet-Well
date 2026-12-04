@@ -13,7 +13,7 @@ license: MIT
 score: 84
 confidence: high
 tested: true
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # Inspect AI — LLM evaluation framework from the UK AI Security Institute
@@ -35,6 +35,7 @@ AI Security Institute (AISI) for frontier-model evaluations.
 - Production runtime guardrails (evals are offline QA, not a firewall)
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/UKGovernmentBEIS/inspect_ai/blob/0.3.249/LICENSE) · [upstream repository](https://github.com/UKGovernmentBEIS/inspect_ai) · [upstream commit 2026-12-04](https://github.com/UKGovernmentBEIS/inspect_ai/commit/ae7160aff24b034ea565ec1a9616c227bb439ef1).
 - License MIT `[V]` — PyPI metadata 0.3.249 (2026-07-23)
 - Published 2026-07-21; very frequent releases `[V]` — PyPI history
 - Institutional provenance: UK Government BEIS/AISI org repo; documented

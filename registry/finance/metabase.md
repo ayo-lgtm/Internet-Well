@@ -13,7 +13,7 @@ license: AGPL-3.0 (OSS edition); commercial editions under Metabase Commercial L
 score: 80
 confidence: medium
 tested: false
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # Metabase — self-hosted BI dashboards and SQL exploration
@@ -41,6 +41,7 @@ layer for a founder's Postgres.
 - Query your replica, not your primary (BI queries can be heavy) `[I]`
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/metabase/metabase/blob/v0.63.1/LICENSE.txt) · [additional source](https://github.com/metabase/metabase/blob/v0.63.1/LICENSE-AGPL.txt) · [upstream repository](https://github.com/metabase/metabase) · [upstream commit 2026-12-04](https://github.com/metabase/metabase/commit/0a9f9ab48d77c3beb4d284b789c5bbd763973011).
 - Licensing structure `[V]` — repository states AGPL OSS + MCL
   commercial editions + embedding license file (2026-07-23)
 - Latest release 63.1, 2026-07-21; 43,500+ commits, very active `[V]`

@@ -13,7 +13,7 @@ license: Apache-2.0
 score: 87
 confidence: high
 tested: true
-last_verified: 2026-07-29
+last_verified: 2026-12-04
 ---
 
 # OSV-Scanner — ecosystem-native dependency vulnerability evidence
@@ -36,6 +36,7 @@ Scans supported manifests, lockfiles, SBOMs, containers, and package inventories
 
 ## Evidence
 
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/google/osv-scanner/blob/v2.3.8/LICENSE) · [upstream repository](https://github.com/google/osv-scanner) · [upstream commit 2026-12-04](https://github.com/google/osv-scanner/commit/1de24e6f3d3d3801187a0f8a9cefea72b1bb352c).
 - Canonical Google-maintained repository and Apache-2.0 license `[V]`.
 - Exact evaluated release `v2.3.8` `[V]`.
 - Tranche 02 installed the exact pin, captured version evidence, and exercised a harmless fixture in CI `[V]`.

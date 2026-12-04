@@ -13,7 +13,7 @@ license: AGPL-3.0
 score: 79
 confidence: medium
 tested: false
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # listmonk — self-hosted newsletter and mailing-list manager
@@ -36,6 +36,7 @@ ownership in-house at SMTP cost instead of per-subscriber SaaS pricing.
   suites `[R]`
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/knadh/listmonk/blob/v6.2.0/LICENSE) · [upstream repository](https://github.com/knadh/listmonk) · [upstream commit 2026-12-04](https://github.com/knadh/listmonk/commit/8212f457641b9472e3cb151077637a6645113a7d).
 - License AGPL-3.0 `[V]` — repository (2026-07-23)
 - Latest v6.2.0, 2026-06-26; sustained releases (41+) `[V]`
 - Maintainer concentration: authored and led by Kailash Nadh (knadh);

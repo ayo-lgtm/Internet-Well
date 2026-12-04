@@ -13,7 +13,7 @@ license: MIT
 score: 87
 confidence: medium
 tested: false
-last_verified: 2026-08-30
+last_verified: 2026-12-04
 ---
 
 # SVGO — production SVG optimization
@@ -36,6 +36,7 @@ production after the source artwork is approved.
   a complete security sanitizer
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/svg/svgo/blob/5765cbe4e0a930dca648c6b81d335b1522cd7375/LICENSE) · [upstream repository](https://github.com/svg/svgo) · [upstream commit 2026-11-08](https://github.com/svg/svgo/commit/31194fb4b3b592d7a65956f8f3b343b9fd6b80a6).
 - Official repository is active and MIT licensed `[V]`
 - Stable release v4.1.0 published 2026-08-24 at commit
   `5765cbe4e0a930dca648c6b81d335b1522cd7375` `[V]`

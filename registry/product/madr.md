@@ -13,7 +13,7 @@ license: MIT OR CC0-1.0 (user's choice)
 score: null
 confidence: high
 tested: not-applicable
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # MADR — lightweight decision-record template
@@ -34,6 +34,7 @@ considered, decision, consequences. Variants from bare to full.
   decisions that are expensive to reverse or explain)
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/adr/madr/blob/4.0.0/LICENSE) · [upstream repository](https://github.com/adr/madr) · [upstream commit 2026-12-04](https://github.com/adr/madr/commit/0aeec91ad7d208ecc1e8244b4d8b73ee11aeb26d).
 - License MIT OR CC0-1.0 dual, user's choice `[V]` — repository
   (2026-07-23)
 - Latest 4.0.0, 2024-09-17; 19 releases, semantic-versioned with changelog

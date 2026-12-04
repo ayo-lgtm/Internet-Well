@@ -13,7 +13,7 @@ license: CC-BY-SA-4.0
 score: null
 confidence: high
 tested: not-applicable
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # OWASP ASVS — application security requirements standard
@@ -36,6 +36,7 @@ facto open standard for "what does a secure application actually require."
   Phase 2)
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/OWASP/ASVS/blob/v5.0.0/LICENSE.md) · [upstream repository](https://github.com/OWASP/ASVS) · [upstream commit 2026-12-02](https://github.com/OWASP/ASVS/commit/621f8e2cce5c2eabaf626d4f3608585938fa1831).
 - License CC-BY-SA-4.0 `[V]` — repository license (2026-07-23)
 - Current stable v5.0.0, released May 2025 at Global AppSec EU `[V]` — repo
   and release notes; v5.0.1 patch in progress `[V]`

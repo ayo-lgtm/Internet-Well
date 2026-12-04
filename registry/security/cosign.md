@@ -13,7 +13,7 @@ license: Apache-2.0
 score: 86
 confidence: high
 tested: true
-last_verified: 2026-07-29
+last_verified: 2026-12-04
 ---
 
 # Cosign — artifact signatures and attestations
@@ -28,6 +28,7 @@ Use where release provenance, artifact identity, issuer policy, or signed attest
 Do not treat a valid signature as proof that an artifact is secure, appropriate, or vulnerability-free. Do not sign production artifacts without approved identities, keys, issuers, and policy.
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/sigstore/cosign/blob/v3.0.6/LICENSE) · [upstream repository](https://github.com/sigstore/cosign) · [upstream commit 2026-12-04](https://github.com/sigstore/cosign/commit/fff1b4bb2a0fc4de253c85ae2d6866f4e4f7817d).
 - Canonical Sigstore project and Apache-2.0 license `[V]`.
 - Exact evaluated release `v3.0.6` `[V]`.
 - Tranche 02 installed the exact pin and exercised the CLI without signing production artifacts `[V]`.

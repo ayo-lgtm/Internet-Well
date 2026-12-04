@@ -13,7 +13,7 @@ license: AGPL-3.0
 score: 79
 confidence: medium
 tested: false
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # EspoCRM — mature self-hosted CRM
@@ -37,6 +37,7 @@ The "boring, proven" counterpart to Twenty's modern take.
   data `[I]`
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/espocrm/espocrm/blob/10.0.3/LICENSE.txt) · [upstream repository](https://github.com/espocrm/espocrm) · [upstream commit 2026-12-04](https://github.com/espocrm/espocrm/commit/46605f229eeb9e7f49ae1d835ba6b47fb3560e31).
 - License AGPL-3.0 `[V]` — repository (2026-07-23)
 - Latest 10.0.3, 2026-07-17; 302 releases, 22,900+ commits — long,
   steady history `[V]`

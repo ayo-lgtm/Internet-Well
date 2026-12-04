@@ -13,7 +13,7 @@ license: CC-BY-4.0
 score: null
 confidence: medium
 tested: not-applicable
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # C4 Model — hierarchical software architecture diagrams
@@ -38,10 +38,8 @@ your repo as text.
   with the model author's own guidance `[C]`)
 
 ## Evidence
-- License: c4model.com content CC-BY-4.0 `[C]` — corroborated by
-  multiple independent sources including the model's Wikipedia entry;
-  the site itself was unreachable from this environment (RECHECK for
-  primary confirmation)
+- 2026-12-04 source recheck `[V]`. The official website licenses the site and its example diagrams under CC BY 4.0. [official site and license](https://c4model.com/).
+- License: CC-BY-4.0 applies to the website and example diagrams `[V]`.
 - Provenance: created by Simon Brown; taught and used industry-wide;
   tooling ecosystem (Structurizr, Mermaid C4, PlantUML/C4) `[C]`
 
@@ -62,5 +60,4 @@ Architectural accuracy; keep diagrams honest or delete them — a wrong
 diagram is worse than none.
 
 ## Score notes
-Not scored (standard/notation). Confidence medium pending
-primary-source license confirmation.
+Not scored (standard/notation).

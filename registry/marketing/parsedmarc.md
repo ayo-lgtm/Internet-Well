@@ -13,7 +13,7 @@ license: Apache-2.0
 score: 80
 confidence: high
 tested: true
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # parsedmarc — DMARC aggregate/failure report analysis
@@ -36,6 +36,7 @@ record-validation half begins.
 - Real-time abuse response (reports arrive on ~daily provider cycles)
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/domainaware/parsedmarc/blob/10.2.4/LICENSE) · [upstream repository](https://github.com/domainaware/parsedmarc) · [upstream commit 2026-11-30](https://github.com/domainaware/parsedmarc/commit/86e9c8da920b66db0701101d9354fd02677497d7).
 - License Apache-2.0 `[V]` — PyPI metadata 10.2.4 (2026-07-23)
 - Published 2026-07-20; active `[V]` — PyPI history
 - Same maintainer (domainaware / Sean Whalen) as checkdmarc — a

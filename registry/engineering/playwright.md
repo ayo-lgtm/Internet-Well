@@ -13,7 +13,7 @@ license: Apache-2.0
 score: 90
 confidence: high
 tested: true
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # Playwright — cross-browser end-to-end testing
@@ -33,6 +33,7 @@ used as a general browser-automation library for agents.
 - Load testing (different tool class)
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/microsoft/playwright/blob/v1.61.1/LICENSE) · [upstream repository](https://github.com/microsoft/playwright) · [upstream commit 2026-12-04](https://github.com/microsoft/playwright/commit/2b9f878491699cbf85272fa8a36959174c2b4911).
 - License Apache-2.0 `[V]` — npm registry metadata for @playwright/test
   1.61.1 (2026-07-23); repository microsoft/playwright `[V]`
 - Published 2026-06-23; monthly release cadence `[V]` — npm publish history

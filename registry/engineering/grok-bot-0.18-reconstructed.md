@@ -2,7 +2,7 @@
 name: Grok Bot 0.18 Reconstructed
 category: engineering
 subcategory: agent-orchestration-reference
-status: experimental
+status: recheck-required
 tier: C
 human_reviewed: false
 type: reference-implementation
@@ -11,9 +11,9 @@ website: null
 pinned_version: main snapshot observed 2026-08-29; repository archived
 license: NOASSERTION (repository exposes no license)
 score: 72
-confidence: high
+confidence: medium
 tested: false
-last_verified: 2026-08-29
+last_verified: 2026-12-04
 ---
 
 # Grok Bot 0.18 Reconstructed — agent orchestration and runtime reference
@@ -67,6 +67,7 @@ These patterns map naturally to Internet Well primitives such as
   owner shortly after publication.
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. GitHub reports the repository as archived. Neither checked root license path resolved. Keep this record on hold for license and provenance review before code reuse or execution. [upstream repository](https://github.com/b-nnett/grok-bot-0.18-reconstructed) · [upstream commit 2026-08-23](https://github.com/b-nnett/grok-bot-0.18-reconstructed/commit/a9f633e09d49a85829b8236331b9e21f7e612634).
 - GitHub repository metadata identifies the project as an unofficial
   reconstruction of Grok Bot 0.18.0 and reports `license: null` `[V]`.
 - Repository README describes readable Electron, host, coordinator,

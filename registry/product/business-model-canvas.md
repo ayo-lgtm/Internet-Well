@@ -13,7 +13,7 @@ license: CC-BY-SA-3.0
 score: null
 confidence: medium
 tested: not-applicable
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # Business Model Canvas — one-page business model articulation
@@ -41,6 +41,7 @@ assumptions.
   trademarks/property; use the framework, not their brand
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Strategyzer's usage policy confirms Creative Commons and attribution requirements. The 3.0 ShareAlike version comes from the canvas footer recorded in prior evidence. [Strategyzer usage policy](https://www.strategyzer.com/legal/usage-of-our-tools).
 - License CC-BY-SA-3.0 `[C]` — Strategyzer's official PDF carries the CC
   BY-SA 3.0 mark and their usage-of-our-tools page states the
   attribution/ShareAlike conditions (strategyzer.com/legal/usage-of-our-

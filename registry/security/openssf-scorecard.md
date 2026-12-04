@@ -13,7 +13,7 @@ license: Apache-2.0
 score: 84
 confidence: high
 tested: false
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # OpenSSF Scorecard — automated supply-chain health checks for repos
@@ -36,6 +36,7 @@ Action, and public API/badge.
 - Non-GitHub/GitLab repositories (limited support)
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/ossf/scorecard/blob/c395761df6afe1a69e476bc60a013a94bcbc153f/LICENSE) · [upstream repository](https://github.com/ossf/scorecard) · [upstream commit 2026-11-27](https://github.com/ossf/scorecard/commit/4c48271472229429091d1e65621856a377c13982).
 - License Apache-2.0 `[V]` — repository license indicator (2026-07-23)
 - Latest release v5.5.0, 2026-04-23, commit c395761 `[V]` — Go module proxy
 - Institutional provenance: Open Source Security Foundation (Linux

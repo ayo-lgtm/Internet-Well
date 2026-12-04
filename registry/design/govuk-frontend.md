@@ -13,7 +13,7 @@ license: MIT
 score: 85
 confidence: high
 tested: true
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # GOV.UK Frontend — institutionally maintained accessible design system
@@ -35,6 +35,7 @@ accessible-by-default UI patterns.
   Crown-branding assets are excluded from the MIT grant)
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/alphagov/govuk-frontend/blob/v6.4.0/LICENSE.txt) · [upstream repository](https://github.com/alphagov/govuk-frontend) · [upstream commit 2026-12-04](https://github.com/alphagov/govuk-frontend/commit/a28043000fef095f1e7a557ed5d8e8e88ce7a4b0).
 - License MIT `[V]` — npm metadata 6.4.0 (2026-07-23)
 - Published 2026-07-16; steady cadence `[V]` — npm history
 - Institutional provenance: maintained by the UK Government Digital

@@ -2,11 +2,11 @@
 
 **GENERATED FILE — do not hand-edit.** Rebuild with `python3 automation/build_index.py`.
 
-78 records as of 2026-10-25 — 50 approved, 18 approved-with-restrictions, 10 experimental. Tiers: 50×B, 28×C. Execution-tested: 28. Human-reviewed: 0 (tier A requires human review — see METHODOLOGY §5a).
+78 records as of 2026-12-04 — 48 approved, 19 approved-with-restrictions, 9 experimental, 2 recheck-required. Tiers: 49×B, 29×C. Execution-tested: 28. Human-reviewed: 0 (tier A requires human review — see METHODOLOGY §5a).
 
 Rejected candidates (tier D) are preserved with evidence in [rejected/README.md](../rejected/README.md); open verification debts in [evidence/RECHECK.md](../evidence/RECHECK.md); execution-test transcript in [evaluations/README.md](../evaluations/README.md).
 
-## ✅ approved (50)
+## ✅ approved (48)
 
 | Name | Category | Tier | Function | License | Pinned | Score | Tested |
 |---|---|---|---|---|---|---|---|
@@ -22,9 +22,8 @@ Rejected candidates (tier D) are preserved with evidence in [rejected/README.md]
 | [SVGO](design/svgo.md) | design | B | logo-vector-optimization | MIT | v4.1.0 (commit 5765cbe4e0a930dca648c6b… | 87 | – |
 | [FastAPI](engineering/fastapi.md) | engineering | B | backend-api-framework | MIT | 0.139.2 (PyPI, published 2026-07-16) | 87 | ✅ |
 | [Inspect AI](engineering/inspect-ai.md) | engineering | B | llm-evaluation | MIT | 0.3.249 (PyPI, published 2026-07-21) | 84 | ✅ |
-| [OWASP Top 10 for LLM Applications / GenAI Security Project](engineering/owasp-llm-top10.md) | engineering | B | ai-security-standard | CC-BY-SA-4.0 | v2.0 list (2024-11-18 release; project… | n/a | n/a |
+| [OWASP Top 10 for LLM Applications / GenAI Security Project](engineering/owasp-llm-top10.md) | engineering | B | ai-security-standard | CC-BY-SA-4.0 | v2.0 list (2024-11-17 release; project… | n/a | n/a |
 | [Playwright](engineering/playwright.md) | engineering | B | e2e-testing | Apache-2.0 | @playwright/test 1.61.1 (npm, publishe… | 90 | ✅ |
-| [PostgreSQL](engineering/postgresql.md) | engineering | B | database | PostgreSQL (OSI-approved, BSD-like) | 16.13 (tested; current majors 16–18 su… | 93 | ✅ |
 | [pre-commit](engineering/pre-commit.md) | engineering | B | git-hooks | MIT | 4.6.1 (PyPI, published 2026-07-21) | 85 | ✅ |
 | [pytest](engineering/pytest.md) | engineering | B | unit-testing-python | MIT | 9.1.1 (PyPI, published 2026-06-19) | 91 | ✅ |
 | [Ruff](engineering/ruff.md) | engineering | B | linting-formatting-python | MIT | 0.15.22 (PyPI, published 2026-07-16) | 88 | ✅ |
@@ -32,7 +31,7 @@ Rejected candidates (tier D) are preserved with evidence in [rejected/README.md]
 | [hledger](finance/hledger.md) | finance | B | bookkeeping | GPL-3.0-or-later | 1.52.1 (2026-04-28) | 80 | ✅ |
 | [dbmate](launch-maintenance/dbmate.md) | launch-maintenance | B | database-migrations | MIT | v2.34.1 (commit ddd00ff09d2034168072bc… | 83 | ✅ |
 | [fastlane](launch-maintenance/fastlane.md) | launch-maintenance | C | release-automation | MIT | 2.237.0 (2026-07-05) | 82 | – |
-| [Common Paper Standard Agreements (CSA, DPA, SLA, NDA family)](legal-compliance/common-paper-csa.md) | legal-compliance | B | legal-templates | CC-BY-4.0 | CSA v2.1 (2024-11-05) | n/a | n/a |
+| [Common Paper Standard Agreements (CSA, DPA, SLA, NDA family)](legal-compliance/common-paper-csa.md) | legal-compliance | B | legal-templates | CC-BY-4.0 | CSA v2.1 (2024-11-04) | n/a | n/a |
 | [NIST AI Risk Management Framework (AI RMF 1.0)](legal-compliance/nist-ai-rmf.md) | legal-compliance | B | ai-governance | Public domain (US federal government work, 17 U.S.C. §105) | AI RMF 1.0 (NIST AI 100-1, 2023-01-26)… | n/a | n/a |
 | [ScanCode Toolkit](legal-compliance/scancode-toolkit.md) | legal-compliance | B | license-compliance | Apache-2.0 AND CC-BY-4.0 (license/data files) per PyPI expression | 32.5.0 (PyPI, published 2026-01-15) | 82 | ✅ |
 | [checkdmarc](marketing/checkdmarc.md) | marketing | B | email-deliverability | Apache-2.0 | 5.17.3 (PyPI, published 2026-06-23) | 79 | ✅ |
@@ -46,7 +45,6 @@ Rejected candidates (tier D) are preserved with evidence in [rejected/README.md]
 | [restic](operations/restic.md) | operations | B | backup-restore | BSD-2-Clause | v0.19.1 (2026-07-05) | 87 | ✅ |
 | [Uptime Kuma](operations/uptime-kuma.md) | operations | C | uptime-monitoring | MIT | 2.4.0 (2026-05-31) | 78 | – |
 | [C4 Model](product/c4-model.md) | product | B | architecture-documentation | CC-BY-4.0 | current site (model stable since ~2011… | n/a | n/a |
-| [GitLab Handbook](product/gitlab-handbook.md) | product | B | company-operations-reference | MIT (repository license) | rolling (104k+ commits; pin by commit … | n/a | n/a |
 | [MADR (Markdown Architectural Decision Records)](product/madr.md) | product | B | decision-records | MIT OR CC0-1.0 (user's choice) | 4.0.0 (2024-09-17) | n/a | n/a |
 | [Open Source Guides (opensource.guide)](product/opensource-guide.md) | product | B | open-source-strategy | CC-BY-4.0 (content); code under licenses listed in notices.md | rolling (5,459 commits; pin by commit … | n/a | n/a |
 | [OpenAPI Specification (OAS)](product/openapi-specification.md) | product | B | api-design-standard | Apache-2.0 | 3.2.0 (2025-09-19) | n/a | n/a |
@@ -61,7 +59,7 @@ Rejected candidates (tier D) are preserved with evidence in [rejected/README.md]
 | [Trivy](security/trivy.md) | security | B | dependency-scanning-sbom | Apache-2.0 | v0.70.0 | 89 | ✅ |
 | [ZAP (Zed Attack Proxy)](security/zaproxy.md) | security | C | dast | Apache-2.0 | v2.17.0 (2025-12-15) | 85 | – |
 
-## ⚠️ approved-with-restrictions (18)
+## ⚠️ approved-with-restrictions (19)
 
 | Name | Category | Tier | Function | License | Pinned | Score | Tested |
 |---|---|---|---|---|---|---|---|
@@ -76,21 +74,21 @@ Rejected candidates (tier D) are preserved with evidence in [rejected/README.md]
 | [Chatwoot](operations/chatwoot.md) | operations | C | customer-support | MIT (core); enterprise/ directory under proprietary enterprise license | v4.16.0 (2026-07-18) | 80 | – |
 | [EspoCRM](operations/espocrm.md) | operations | C | crm | AGPL-3.0 | 10.0.3 (2026-07-17) | 79 | – |
 | [Grafana](operations/grafana.md) | operations | C | observability-dashboards | AGPL-3.0-only (with per-directory Apache-2.0 exceptions per LICENSING.md) | v13.1.1 (2026-07-21) | 83 | – |
-| [Twenty](operations/twenty.md) | operations | C | crm | AGPL-3.0 (core); files marked "@license Enterprise" under Twenty Commercial License | v2.23.0 (2026-07-22) | 76 | – |
+| [Twenty](operations/twenty.md) | operations | C | crm | AGPL-3.0 (core); files marked "@license Enterprise" under Twenty Commercial License | twenty/v2.23.0 (2026-07-22) | 76 | – |
 | [Business Model Canvas](product/business-model-canvas.md) | product | B | business-modeling | CC-BY-SA-3.0 | canonical single-page canvas (stable s… | n/a | n/a |
+| [GitLab Handbook](product/gitlab-handbook.md) | product | B | company-operations-reference | MIT (repository); CC-BY-SA-4.0 (handbook content) | rolling (104k+ commits; pin by commit … | n/a | n/a |
 | [Cosign](security/cosign.md) | security | B | artifact-signing-attestation | Apache-2.0 | v3.0.6 | 86 | ✅ |
 | [FingerprintJS](security/fingerprintjs.md) | security | C | browser-fingerprinting-abuse-prevention | MIT | v5.2.0 | 78 | – |
 | [OWASP ZAP](security/owasp-zap.md) | security | B | dast | Apache-2.0 | v2.17.0 | 84 | ✅ |
 | [Semgrep CE (Community Edition)](security/semgrep.md) | security | B | sast | LGPL-2.1-only (engine); official rules are NOT open source — Semgrep Rules License v1.0 | 1.171.0 (PyPI, published 2026-07-22) | 78 | ✅ |
 | [TruffleHog](security/trufflehog.md) | security | B | verified-secret-detection | AGPL-3.0-only | v3.95.2 | 80 | ✅ |
 
-## 🧪 experimental (10)
+## 🧪 experimental (9)
 
 | Name | Category | Tier | Function | License | Pinned | Score | Tested |
 |---|---|---|---|---|---|---|---|
 | [Callstack agent-device](engineering/agent-device.md) | engineering | C | ios-agent-verification | MIT | 45125d717b207736dd47bc7969edbff7807a6e… | 64 | – |
 | [Google ARTEMIS](engineering/artemis.md) | engineering | C | android-agent-testing | Apache-2.0 | 351ca8422f7b5b54e80a9c1ce03a222e02415b… | 65 | – |
-| [Grok Bot 0.18 Reconstructed](engineering/grok-bot-0.18-reconstructed.md) | engineering | C | agent-orchestration-reference | NOASSERTION (repository exposes no license) | main snapshot observed 2026-08-29; rep… | 72 | – |
 | [Mobile Next mobile-mcp](engineering/mobile-mcp.md) | engineering | C | ios-mcp-automation | Apache-2.0 | 294f403f2fe94ae86fc086181ebc1c1ec5b5c9… | 60 | – |
 | [promptfoo](engineering/promptfoo.md) | engineering | C | llm-testing-redteaming | MIT | 0.121.19 (npm, published 2026-07-14) | n/a | – |
 | [OpenMontage](marketing/openmontage.md) | marketing | C | agentic-video-production | AGPL-3.0-only | 08e2151fa02de28a5d6a312b3d575692bf147a… | 77 | – |
@@ -98,6 +96,13 @@ Rejected candidates (tier D) are preserved with evidence in [rejected/README.md]
 | [MiroFish](product/mirofish.md) | product | C | multi-agent-decision-simulation | AGPL-3.0-only | v0.1.2 (released 2026-03-07) | 62 | – |
 | [REA (Reverse Engineer Anything)](security/rea.md) | security | C | reverse-engineering | MIT (REA itself); bundled third_party submodules carry their own licenses — see THIRD_PARTY_NOTICES.md | rea-agents 6.5.0 (npm, tag rea-agents-… | n/a | – |
 | [SkillSpector](security/skillspector.md) | security | C | agent-skill-security-scanning | Apache-2.0 | v2.12.0 (tag commit c7958a3268d9498644… | n/a | ✅ |
+
+## ⏳ recheck-required (2)
+
+| Name | Category | Tier | Function | License | Pinned | Score | Tested |
+|---|---|---|---|---|---|---|---|
+| [Grok Bot 0.18 Reconstructed](engineering/grok-bot-0.18-reconstructed.md) | engineering | C | agent-orchestration-reference | NOASSERTION (repository exposes no license) | main snapshot observed 2026-08-29; rep… | 72 | – |
+| [PostgreSQL](engineering/postgresql.md) | engineering | C | database | PostgreSQL (OSI-approved, BSD-like) | 16.13 (historical smoke-test pin) | 93 | ✅ |
 
 ## Coverage
 

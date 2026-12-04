@@ -13,7 +13,7 @@ license: MIT (core); enterprise/ directory under proprietary enterprise license
 score: 80
 confidence: medium
 tested: false
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # Chatwoot — live chat and omni-channel support desk
@@ -37,6 +37,7 @@ responses, and automation rules.
   Redis `[I]`
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. The core and enterprise license files both resolve at v4.16.0. [source file reviewed](https://github.com/chatwoot/chatwoot/blob/v4.16.0/LICENSE) · [additional source](https://github.com/chatwoot/chatwoot/blob/v4.16.0/enterprise/LICENSE) · [upstream repository](https://github.com/chatwoot/chatwoot) · [upstream commit 2026-12-04](https://github.com/chatwoot/chatwoot/commit/c9204f1e8481c1b4268f26751048e1e8c897b675).
 - Core license MIT with explicit enterprise/ carve-out `[V]` — LICENSE
   file (2026-07-23)
 - Latest v4.16.0, 2026-07-18; active `[V]` — repo page

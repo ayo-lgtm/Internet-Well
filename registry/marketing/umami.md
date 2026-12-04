@@ -13,7 +13,7 @@ license: MIT
 score: 79
 confidence: medium
 tested: false
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # Umami — MIT-licensed privacy-focused web analytics
@@ -32,6 +32,7 @@ positions itself as an open alternative to GA/Mixpanel/Amplitude.
 - High-traffic sites where ClickHouse-backed options scale better `[I]`
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/umami-software/umami/blob/v3.2.0/LICENSE) · [upstream repository](https://github.com/umami-software/umami) · [upstream commit 2026-12-03](https://github.com/umami-software/umami/commit/71b7be542490e6b7b342e4cf6873af592fbc1833).
 - License MIT `[V]` — repository (2026-07-23)
 - Latest v3.2.0, 2026-06-24; active `[V]` — repo page
 - Maintainer: umami-software organization with an associated cloud company

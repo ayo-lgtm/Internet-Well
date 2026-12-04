@@ -13,7 +13,7 @@ license: MIT
 score: 84
 confidence: high
 tested: true
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # Gitleaks — secrets detection for git repositories
@@ -34,6 +34,7 @@ entropy detectors. Runs as a CLI, pre-commit hook, or GitHub Action.
 - Scanning non-git binary artifacts (limited support).
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/gitleaks/gitleaks/blob/8d1f98c7967eb1e79cb44ac6241a124e145d2165/LICENSE) · [upstream repository](https://github.com/gitleaks/gitleaks) · [upstream commit 2026-10-23](https://github.com/gitleaks/gitleaks/commit/5f6ec56cfa6f8c67648d863582c7ae2f206d5c1c).
 - License MIT `[V]` — GitHub API `license.spdx_id: MIT` (2026-07-23)
 - Actively maintained `[V]` — GitHub API `pushed_at: 2026-07-22`, not archived
 - Latest release v8.30.1, 2026-02-21 `[V]` — Go module proxy

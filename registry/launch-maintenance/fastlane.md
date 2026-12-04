@@ -13,7 +13,7 @@ license: MIT
 score: 82
 confidence: medium
 tested: false
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # fastlane — iOS/Android build and release automation
@@ -37,6 +37,7 @@ toolchain for mobile release automation.
   still Apple/Google's `[I]`
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/fastlane/fastlane/blob/2.237.0/LICENSE) · [upstream repository](https://github.com/fastlane/fastlane) · [upstream commit 2026-12-04](https://github.com/fastlane/fastlane/commit/87a9f75d0ddbc472bd982853d9c916bca13c197b).
 - License MIT `[V]` — repository (2026-07-23)
 - Latest 2.237.0, 2026-07-05; 567 releases, 16,800+ commits, active `[V]`
 - Governance: community core team (Tumbleson, Wallner, Holtz, et al.)

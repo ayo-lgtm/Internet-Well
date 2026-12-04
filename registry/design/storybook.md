@@ -13,7 +13,7 @@ license: MIT
 score: 88
 confidence: medium
 tested: false
-last_verified: 2026-08-30
+last_verified: 2026-12-04
 ---
 
 # Storybook — component workshop, documentation, and testing surface
@@ -36,6 +36,7 @@ interaction testing, visual testing integrations, and accessibility tooling
 - To publish private designs, customer data, secrets, or internal endpoints
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/storybookjs/storybook/blob/v10.5.10/LICENSE) · [upstream repository](https://github.com/storybookjs/storybook) · [upstream commit 2026-12-04](https://github.com/storybookjs/storybook/commit/cd7afac0229e66f2e61d033a35226a582af264b2).
 - Official repository is active and MIT licensed `[V]`
 - Stable release v10.5.10 published 2026-08-20 `[V]`
 - Official documentation describes isolated component development, testing,

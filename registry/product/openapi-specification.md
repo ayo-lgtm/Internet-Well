@@ -13,7 +13,7 @@ license: Apache-2.0
 score: null
 confidence: high
 tested: not-applicable
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # OpenAPI Specification — the standard for describing HTTP APIs
@@ -33,6 +33,7 @@ security scanning (e.g. ZAP API scans import OpenAPI).
   candidate)
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/OAI/OpenAPI-Specification/blob/3.2.0/LICENSE) · [upstream repository](https://github.com/OAI/OpenAPI-Specification) · [upstream commit 2026-10-18](https://github.com/OAI/OpenAPI-Specification/commit/4f86429f134f7e48b6351563549b4502fc69de52).
 - License Apache-2.0 `[V]` — repository (2026-07-23)
 - Latest spec release 3.2.0, 2025-09-19 `[V]` — repo releases
 - Governance: OpenAPI Initiative, a Linux Foundation collaborative project

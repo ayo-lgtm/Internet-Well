@@ -13,7 +13,7 @@ license: MIT
 score: 78
 confidence: high
 tested: false
-last_verified: 2026-08-29
+last_verified: 2026-12-04
 ---
 
 # FingerprintJS — client-side browser fingerprinting
@@ -33,6 +33,7 @@ FingerprintJS queries browser attributes and computes a hashed visitor identifie
 - Where applicable consent, notice, retention, purpose-limitation, and regional privacy requirements have not been reviewed.
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/fingerprintjs/fingerprintjs/blob/v5.2.0/LICENSE) · [upstream repository](https://github.com/fingerprintjs/fingerprintjs) · [upstream commit 2026-10-21](https://github.com/fingerprintjs/fingerprintjs/commit/7a738d0e9920c7431b34aff24b345a21f9054855).
 - Official repository metadata reports an active TypeScript project under the MIT license `[V]`.
 - Official README describes client-side fingerprint generation and persistence across incognito/private mode and browser-data clearing `[V]`.
 - Official README expressly warns that client-side fingerprints are vulnerable to spoofing/reverse engineering and less accurate than the commercial offering `[V]`.

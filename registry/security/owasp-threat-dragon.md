@@ -13,7 +13,7 @@ license: Apache-2.0
 score: 75
 confidence: medium
 tested: false
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # OWASP Threat Dragon — threat modeling diagrams and threat catalogs
@@ -34,6 +34,7 @@ Bitbucket storage integration) and desktop builds (Windows/macOS/Linux).
 - Teams needing enterprise workflow/reporting (out of scope)
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. The tagged package manifest identifies the v2.6.2 license as Apache-2.0. [source file reviewed](https://github.com/OWASP/threat-dragon/blob/v2.6.2/package.json) · [upstream repository](https://github.com/OWASP/threat-dragon) · [upstream commit 2026-11-19](https://github.com/OWASP/threat-dragon/commit/c27988f2e69b27ff11c895309eeaf3ac638aff40).
 - License Apache-2.0 `[V]` — repository license indicator (2026-07-23)
 - Latest release v2.6.2, 2026-05-10 `[V]` — repository releases
 - OWASP "Production" project status `[M]` — OWASP project page claim

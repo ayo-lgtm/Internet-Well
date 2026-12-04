@@ -15,7 +15,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from verify_registry import parse_front_matter, REGISTRY, CATEGORIES  # noqa: E402
 
 STATUS_ICON = {"approved": "✅", "approved-with-restrictions": "⚠️",
-               "experimental": "🧪"}
+               "experimental": "🧪", "recheck-required": "⏳"}
 
 
 def load_records():
@@ -79,7 +79,8 @@ def build():
     cols = ("| Name | Category | Tier | Function | License | Pinned | "
             "Score | Tested |\n|---|---|---|---|---|---|---|---|")
     body = []
-    for status in ("approved", "approved-with-restrictions", "experimental"):
+    for status in ("approved", "approved-with-restrictions", "experimental",
+                   "recheck-required"):
         if status not in by_status:
             continue
         body.append(f"## {STATUS_ICON[status]} {status} "

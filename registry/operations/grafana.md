@@ -13,7 +13,7 @@ license: AGPL-3.0-only (with per-directory Apache-2.0 exceptions per LICENSING.m
 score: 83
 confidence: medium
 tested: false
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # Grafana — dashboards and observability UI
@@ -38,6 +38,7 @@ Prometheus.
 - Grafana Cloud/Enterprise features are proprietary (open-core boundary).
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. The tagged license inventory lists AGPL terms and Apache-2.0 exceptions. [source file reviewed](https://github.com/grafana/grafana/blob/v13.1.1/LICENSE) · [additional source](https://github.com/grafana/grafana/blob/v13.1.1/LICENSING.md) · [upstream repository](https://github.com/grafana/grafana) · [upstream commit 2026-12-04](https://github.com/grafana/grafana/commit/1dc3f6db4e1216443717f9f25ec28f8436d22d18).
 - License AGPL-3.0 with documented exceptions `[V]` — repo license +
   LICENSING.md reference (2026-07-23)
 - Latest v13.1.1, 2026-07-21; very active (71k+ commits, 628 releases)

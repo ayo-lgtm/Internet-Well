@@ -13,7 +13,7 @@ license: Public domain (US federal government work, 17 U.S.C. §105)
 score: null
 confidence: medium
 tested: not-applicable
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # NIST AI RMF — the reference framework for AI risk governance
@@ -36,6 +36,7 @@ Profile (AI 600-1) listing GenAI-specific risks and suggested actions.
   not frameworks — counsel required)
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. NIST confirms both publication identifiers and reports that a revision of AI RMF 1.0 is in progress. [NIST AI 100-1](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10) · [NIST AI 600-1](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf) · [revision status](https://www.nist.gov/itl/ai-risk-management-framework).
 - AI RMF 1.0 released 2023-01-26 `[C]` — NIST announcements + multiple
   independent sources; Generative AI Profile (AI 600-1) July 2024 `[C]`
 - Publication identifiers NIST AI 100-1 / AI 600-1 `[C]` — corroborated

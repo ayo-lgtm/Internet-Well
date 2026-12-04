@@ -13,7 +13,7 @@ license: Apache-2.0
 score: 85
 confidence: high
 tested: false
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # Grype — vulnerability scanner for images, filesystems, and SBOMs
@@ -33,6 +33,7 @@ risk prioritization and OpenVEX filtering.
 - Air-gapped use without a mirrored vulnerability DB
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/anchore/grype/blob/3b014b00097d43933e5cce485e744db8289a406f/LICENSE) · [upstream repository](https://github.com/anchore/grype) · [upstream commit 2026-12-02](https://github.com/anchore/grype/commit/9719d6262700bdeef2825a73f64b21641eb82e6c).
 - License Apache-2.0 `[V]` — repository license indicator (2026-07-23)
 - Latest release v0.116.0, 2026-07-16, commit 3b014b0 `[V]` — Go module
   proxy metadata

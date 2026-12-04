@@ -13,7 +13,7 @@ license: MIT
 score: 83
 confidence: high
 tested: true
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # dbmate — framework-agnostic SQL schema migrations
@@ -37,6 +37,7 @@ stack is.
 - Data (row) migrations at scale need care beyond schema files
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/amacneil/dbmate/blob/ddd00ff09d2034168072bc7870f815f9e6f1594d/LICENSE) · [upstream repository](https://github.com/amacneil/dbmate) · [upstream commit 2026-12-02](https://github.com/amacneil/dbmate/commit/70306df46346c454bc401908b7cf551c096329fc).
 - License MIT `[V]` — repository (2026-07-23)
 - Latest v2.34.1, 2026-07-09, commit ddd00ff `[V]` — Go module proxy
   (verifiable provenance)

@@ -13,7 +13,7 @@ license: MIT
 score: 91
 confidence: high
 tested: true
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # pytest — Python testing framework
@@ -30,6 +30,7 @@ xdist parallelism, hypothesis integration).
 - Non-Python stacks; browser E2E (Playwright)
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/pytest-dev/pytest/blob/9.1.1/LICENSE) · [upstream repository](https://github.com/pytest-dev/pytest) · [upstream commit 2026-11-30](https://github.com/pytest-dev/pytest/commit/f0b067d1921ab1fcb96aa484aa9ce0574e1fe8c0).
 - License MIT `[V]` — PyPI `license_expression: MIT` (2026-07-23)
 - Latest 9.1.1 published 2026-06-19 `[V]` — PyPI JSON API
 - Community-governed multi-maintainer org (pytest-dev) with long history

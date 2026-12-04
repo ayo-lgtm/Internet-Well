@@ -13,7 +13,7 @@ license: AGPL-3.0 (root LICENSE); packages/ee enterprise directory present — a
 score: 76
 confidence: medium
 tested: false
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # Documenso — open-source document signing
@@ -43,6 +43,7 @@ audit trails; API and embedding support.
   archives backed up independently (restic) `[I]`
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. The root AGPL license and commercial license under `packages/ee` both resolve at v2.15.0. [source file reviewed](https://github.com/documenso/documenso/blob/v2.15.0/LICENSE) · [additional source](https://github.com/documenso/documenso/blob/v2.15.0/packages/ee/LICENSE) · [upstream repository](https://github.com/documenso/documenso) · [upstream commit 2026-12-02](https://github.com/documenso/documenso/commit/c1ab97e729916bab8794be59ac16c0e0598ae0a8).
 - License AGPL-3.0 `[V]` — repository (2026-07-23)
 - Latest v2.15.0, 2026-07-21; active (53 releases) `[V]`
 - Corporate maintainer: Documenso Inc. `[C]`

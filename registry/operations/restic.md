@@ -13,7 +13,7 @@ license: BSD-2-Clause
 score: 87
 confidence: high
 tested: true
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # restic — encrypted, deduplicated backups
@@ -36,6 +36,7 @@ restore.
   not a backup — schedule restore drills)
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/restic/restic/blob/v0.19.1/LICENSE) · [upstream repository](https://github.com/restic/restic) · [upstream commit 2026-12-02](https://github.com/restic/restic/commit/f6b8187e1065245e3fb86c652e5aae0cb7880dde).
 - License BSD-2-Clause `[V]` — repository (2026-07-23)
 - Latest v0.19.1, 2026-07-05; long release history (51+), GOVERNANCE.md
   present `[V]` — repo

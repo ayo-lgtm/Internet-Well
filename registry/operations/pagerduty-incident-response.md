@@ -13,7 +13,7 @@ license: Apache-2.0
 score: null
 confidence: medium
 tested: not-applicable
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # PagerDuty Incident Response Docs — a real company's IR process, open-sourced
@@ -36,6 +36,7 @@ during-incident procedures, and postmortem process with templates.
   Prometheus alerting records)
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/PagerDuty/incident-response-docs/blob/464fc9d3e47e19e9d8da17cec1a41dc09624e95a/LICENSE) · [upstream repository](https://github.com/PagerDuty/incident-response-docs) · [upstream commit 2026-07-02](https://github.com/PagerDuty/incident-response-docs/commit/464fc9d3e47e19e9d8da17cec1a41dc09624e95a).
 - License Apache-2.0 `[V]` — repository (2026-07-23)
 - Maintainer: PagerDuty (corporate org repo, used for their own onboarding)
   `[V]` — repo description; this is a rare "reference implementation of a

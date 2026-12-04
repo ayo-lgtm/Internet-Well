@@ -13,7 +13,7 @@ license: MIT
 score: 83
 confidence: medium
 tested: false
-last_verified: 2026-08-30
+last_verified: 2026-12-04
 ---
 
 # Color.js — standards-oriented color conversion and calculation
@@ -35,6 +35,7 @@ The project is maintained by editors of CSS Color specifications `[V]`.
 - To use color as the only carrier of meaning
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/color-js/color.js/blob/v0.7.1/LICENSE) · [upstream repository](https://github.com/color-js/color.js) · [upstream commit 2026-11-30](https://github.com/color-js/color.js/commit/173312108cb16bc3b868471d444ce8f5491a603f).
 - Official repository is MIT licensed, active, and identifies its maintainers'
   CSS Color standards role `[V]`
 - Stable release v0.7.1 published 2026-07-24 `[V]`

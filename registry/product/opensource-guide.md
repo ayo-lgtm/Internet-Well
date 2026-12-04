@@ -13,7 +13,7 @@ license: CC-BY-4.0 (content); code under licenses listed in notices.md
 score: null
 confidence: high
 tested: not-applicable
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # Open Source Guides — running and sustaining open-source projects
@@ -35,6 +35,7 @@ Source Work," maintainer self-care, and metrics.
 - Product/company strategy generally — it is scoped to open source
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/github/opensource.guide/blob/e7ac98e94600c5eea834f9a026c000d26b28df24/LICENSE) · [additional source](https://github.com/github/opensource.guide/blob/e7ac98e94600c5eea834f9a026c000d26b28df24/notices.md) · [upstream repository](https://github.com/github/opensource.guide) · [upstream commit 2026-09-30](https://github.com/github/opensource.guide/commit/e7ac98e94600c5eea834f9a026c000d26b28df24).
 - Content license CC-BY-4.0 `[V]` — repository (2026-07-23); split code
   licensing documented in notices.md `[V]`
 - Provenance: created and curated by GitHub with named community

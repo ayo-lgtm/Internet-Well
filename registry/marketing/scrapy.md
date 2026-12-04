@@ -13,7 +13,7 @@ license: BSD-3-Clause
 score: 84
 confidence: high
 tested: true
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # Scrapy — structured web data collection for market research
@@ -41,6 +41,7 @@ reproducibly instead of by hand.
   interpretation remain human work
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/scrapy/scrapy/blob/2.17.0/LICENSE) · [upstream repository](https://github.com/scrapy/scrapy) · [upstream commit 2026-12-03](https://github.com/scrapy/scrapy/commit/d890731bd74d2da560df5d1e77e7004400fc1e82).
 - License BSD-3-Clause `[V]` — PyPI metadata 2.17.0 (2026-07-23)
 - Published 2026-07-07; long-lived project (since 2008) with active
   multi-maintainer community stewarded by Zyte `[C]`

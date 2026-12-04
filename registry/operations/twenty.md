@@ -8,12 +8,12 @@ human_reviewed: false
 type: tool
 canonical_repo: https://github.com/twentyhq/twenty
 website: https://twenty.com
-pinned_version: v2.23.0 (2026-07-22)
+pinned_version: twenty/v2.23.0 (2026-07-22)
 license: AGPL-3.0 (core); files marked "@license Enterprise" under Twenty Commercial License
 score: 76
 confidence: medium
 tested: false
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # Twenty — modern open-source CRM
@@ -38,6 +38,7 @@ modern data-model-first UI; positioned as an open Salesforce alternative.
   before committing business data `[I]`
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. The upstream ref uses the `twenty/` namespace. At that ref, the license contains the AGPLv3 text and separate enterprise file terms. [source file reviewed](https://github.com/twentyhq/twenty/blob/twenty/v2.23.0/LICENSE) · [upstream repository](https://github.com/twentyhq/twenty) · [upstream commit 2026-12-04](https://github.com/twentyhq/twenty/commit/fb17a06f8fc3e23b07c05814182da7368fbb5c6c).
 - License structure `[V]` — LICENSE file: AGPLv3 + Commercial-by-marker
   (2026-07-23)
 - Latest v2.23.0, 2026-07-22; very active `[V]` — repo page

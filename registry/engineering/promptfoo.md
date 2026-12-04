@@ -13,7 +13,7 @@ license: MIT
 score: null
 confidence: low
 tested: false
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # promptfoo — declarative prompt testing and LLM red-teaming
@@ -48,3 +48,7 @@ Open items blocking approval (tracked in RECHECK):
 
 ## Required human review
 Red-team runs against anything but your own endpoints; telemetry posture.
+
+## Source recheck
+
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/promptfoo/promptfoo/blob/0.121.19/LICENSE) · [upstream repository](https://github.com/promptfoo/promptfoo) · [upstream commit 2026-12-04](https://github.com/promptfoo/promptfoo/commit/26617207b5805606e9e14c7a0b7cbf9c31e131b8).

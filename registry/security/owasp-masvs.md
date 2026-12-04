@@ -13,7 +13,7 @@ license: CC-BY-SA-4.0
 score: null
 confidence: high
 tested: not-applicable
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # OWASP MASVS — mobile app security requirements standard
@@ -35,6 +35,7 @@ code quality, resilience). Part of the OWASP MAS trio: MASVS (requirements)
 - Web-only products (use ASVS — `registry/security/owasp-asvs.md`)
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. The v2.1.0 README resolves. The official frontispiece states CC BY-SA 4.0. [copyright and license](https://mas.owasp.org/MASVS/02-Frontispiece/) · [source file reviewed](https://github.com/OWASP/masvs/blob/v2.1.0/README.md) · [upstream repository](https://github.com/OWASP/masvs) · [upstream commit 2026-09-21](https://github.com/OWASP/masvs/commit/bbe226fd17e6dab51927f392936deef31c816423).
 - License CC-BY-SA-4.0 `[V]` — repository (2026-07-23)
 - Latest v2.1.0, 2024-01-18 `[V]` — releases; slow cadence normal for a
   standard; the MAS project remains active around it `[C]` — mas.owasp.org
