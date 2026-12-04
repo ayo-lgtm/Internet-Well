@@ -2410,6 +2410,25 @@
    "readiness": "experimental",
    "risk": "medium",
    "recommendation": "self-hosted-agent-workspace"
+  },
+  {
+   "slug": "ethanplusai/sellbird",
+   "name": "Sellbird",
+   "url": "https://github.com/ethanplusai/sellbird",
+   "capabilities": [
+    "sales-outreach",
+    "lead-discovery",
+    "email-verification",
+    "cold-email",
+    "reply-management",
+    "self-hosted",
+    "human-approval"
+   ],
+   "role": "platform",
+   "license": "AGPL-3.0",
+   "readiness": "experimental",
+   "risk": "high-data",
+   "recommendation": "human-reviewed-sales-outreach"
   }
  ]
 }
