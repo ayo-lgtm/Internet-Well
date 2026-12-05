@@ -2410,6 +2410,22 @@
    "readiness": "experimental",
    "risk": "medium",
    "recommendation": "self-hosted-agent-workspace"
+  },
+  {
+   "slug": "openai/mcpfs",
+   "name": "mcpfs \u2014 MCP Filesystem Tools",
+   "url": "https://github.com/openai/mcpfs",
+   "capabilities": [
+    "mcp",
+    "filesystem-interface",
+    "agent-tools",
+    "token-efficiency"
+   ],
+   "role": "tool",
+   "license": "Apache-2.0",
+   "readiness": "experimental",
+   "risk": "low",
+   "recommendation": "mcp-as-filesystem"
   }
  ]
 }
