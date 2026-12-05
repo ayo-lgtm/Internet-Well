@@ -2429,6 +2429,39 @@
    "readiness": "experimental",
    "risk": "high-data",
    "recommendation": "human-reviewed-sales-outreach"
+  },
+  {
+   "slug": "agentverse-os/AgentVerse-OS",
+   "name": "AgentVerse OS",
+   "url": "https://github.com/agentverse-os/AgentVerse-OS",
+   "capabilities": [
+    "self-hosted",
+    "agent-workspace",
+    "browser-desktop",
+    "containerized-development",
+    "coding-agent-orchestration"
+   ],
+   "role": "platform",
+   "license": "Apache-2.0",
+   "readiness": "experimental",
+   "risk": "high-autonomy",
+   "recommendation": "single-user-agent-workspace-research"
+  },
+  {
+   "slug": "Zie619/n8n-workflows",
+   "name": "n8n Workflow Collection",
+   "url": "https://github.com/Zie619/n8n-workflows",
+   "capabilities": [
+    "workflow-templates",
+    "n8n",
+    "workflow-automation",
+    "integration-examples"
+   ],
+   "role": "reference-implementation",
+   "license": "MIT",
+   "readiness": "reference",
+   "risk": "high-autonomy",
+   "recommendation": "workflow-templates-review-before-import"
   }
  ]
 }
