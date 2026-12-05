@@ -13,7 +13,7 @@ license: Apache-2.0
 score: 89
 confidence: high
 tested: true
-last_verified: 2026-07-29
+last_verified: 2026-12-04
 ---
 
 # Trivy — vulnerability, misconfiguration, secret, and SBOM scanner
@@ -36,6 +36,7 @@ Scans container images, filesystems, git repositories, and infrastructure-as-cod
 
 ## Evidence
 
+- 2026-12-04 source recheck `[V]`. The advisory describes a March 2026 compromise affecting v0.69.4 and separate distribution channels. Keep verifying provenance for the retained v0.70.0 binary and any separately versioned CI integration. [upstream incident advisory](https://github.com/aquasecurity/trivy/security/advisories/GHSA-69fq-xp46-6x23) · [source file reviewed](https://github.com/aquasecurity/trivy/blob/v0.70.0/LICENSE) · [upstream repository](https://github.com/aquasecurity/trivy) · [upstream commit 2026-12-03](https://github.com/aquasecurity/trivy/commit/4670659fafa2770aa1b3d27e06b10cd4b3f175e9).
 - Apache-2.0 license and Aqua Security stewardship `[V]`.
 - Exact evaluated release `v0.70.0` is immutable and signed, with checksums, SBOM, Sigstore metadata, and release attestation `[V]`.
 - Tranche 02 installed the exact pin, captured version evidence, and exercised harmless scanning behavior in CI `[V]`.

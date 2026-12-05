@@ -2,18 +2,18 @@
 name: GitLab Handbook
 category: product
 subcategory: company-operations-reference
-status: approved
+status: approved-with-restrictions
 tier: B
 human_reviewed: false
 type: reference-implementation
 canonical_repo: https://gitlab.com/gitlab-com/content-sites/handbook
 website: https://handbook.gitlab.com
 pinned_version: rolling (104k+ commits; pin by commit when vendoring)
-license: MIT (repository license)
+license: MIT (repository); CC-BY-SA-4.0 (handbook content)
 score: null
 confidence: medium
 tested: not-applicable
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # GitLab Handbook — a public company's complete operating manual
@@ -42,6 +42,7 @@ real source of truth.
   review required before adopting any policy text
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. The repository has an MIT notice, and the public handbook usage page states CC BY-SA 4.0 for handbook content. [repository license](https://gitlab.com/gitlab-com/content-sites/handbook/-/blob/e6056ea23b58d8980f8dde34ae0a9737d2a01b8a/LICENSE) · [handbook terms](https://handbook.gitlab.com/handbook/about/handbook-usage/).
 - Repository license MIT `[V]` — gitlab.com repo (2026-07-23)
 - Massive sustained activity: 104,320 commits; current repo since 2023
   (content history longer) `[V]`
@@ -53,10 +54,10 @@ real source of truth.
 - Reference documentation; structure and license verified.
 
 ## Legal / licensing findings
-- MIT repository license: reuse and adaptation permitted with license
-  notice. GitLab trademarks/branding are not licensed — strip branding
-  when adapting. Some content references GitLab-specific legal terms
-  that are theirs, not templates.
+- The repository carries an MIT notice. GitLab separately states that the
+  handbook content is under CC BY-SA 4.0. Credit GitLab and apply ShareAlike
+  when sharing adapted handbook content. Preserve the MIT notice where it
+  applies to repository files. GitLab trademarks have separate terms.
 
 ## Installation
 Read online; vendor specific pages (with attribution) into your ops

@@ -13,7 +13,7 @@ license: LGPL-2.1-only (engine); official rules are NOT open source — Semgrep 
 score: 78
 confidence: high
 tested: true
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # Semgrep CE — pattern-based static analysis (SAST)
@@ -39,6 +39,7 @@ violations; runs locally and in CI.
   `experimental` status, not yet validated in this registry
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/semgrep/semgrep/blob/v1.171.0/LICENSE) · [upstream repository](https://github.com/semgrep/semgrep) · [upstream commit 2026-12-02](https://github.com/semgrep/semgrep/commit/f769b01a94fbe8cb4f71bc71a6590f37c0596b0a).
 - Engine license LGPL-2.1 `[V]` — repository license indicator (2026-07-23)
 - Latest version 1.171.0 published 2026-07-22 `[V]` — PyPI JSON API
 - Rules license: "Semgrep Rules License v. 1.0" `[V]` — LICENSE file of

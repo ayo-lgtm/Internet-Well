@@ -6,14 +6,14 @@ status: approved
 tier: B
 human_reviewed: false
 type: tool
-canonical_repo: https://github.com/simonmichael/hledger
+canonical_repo: https://github.com/hledgerorg/hledger
 website: https://hledger.org
 pinned_version: 1.52.1 (2026-04-28)
 license: GPL-3.0-or-later
 score: 80
 confidence: medium
 tested: true  # at Ubuntu distro version 1.30.1; pinned upstream 1.52.1 untested
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # hledger — plain-text double-entry accounting
@@ -35,6 +35,7 @@ currency, budgeting. Your books live in git-versionable text you own.
 - Founders unwilling to learn double-entry basics (real learning curve)
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. GitHub resolves the old owner path to `hledgerorg`. The pinned package manifest states GPL-3.0-or-later. [source file reviewed](https://github.com/hledgerorg/hledger/blob/1.52.1/LICENSE) · [additional source](https://github.com/hledgerorg/hledger/blob/1.52.1/hledger/LICENSE) · [additional source](https://github.com/hledgerorg/hledger/blob/1.52.1/hledger/hledger.cabal) · [upstream repository](https://github.com/hledgerorg/hledger).
 - License GPL-3.0 `[V]` — repository (2026-07-23)
 - Latest 1.52.1, 2026-04-28; quarterly-ish release rhythm since 2007 `[V]`
 - Maintainer: Simon Michael (primary) + 185+ contributors `[V]` — repo;

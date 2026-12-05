@@ -13,7 +13,7 @@ license: MIT
 score: 85
 confidence: high
 tested: true
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # pre-commit — multi-language git hook manager
@@ -32,6 +32,7 @@ time and in CI, with hook repos pinned by revision.
   re-run the same checks)
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/pre-commit/pre-commit/blob/v4.6.1/LICENSE) · [upstream repository](https://github.com/pre-commit/pre-commit) · [upstream commit 2026-11-09](https://github.com/pre-commit/pre-commit/commit/ba5c4209a6d561b0dff5db24620778d2133d068e).
 - License MIT `[V]` — PyPI metadata (2026-07-23)
 - Latest 4.6.1 published 2026-07-21 `[V]` — PyPI JSON API
 - Maintainer: Anthony Sottile (asottile), long-running project with high

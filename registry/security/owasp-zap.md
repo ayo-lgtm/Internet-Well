@@ -13,7 +13,7 @@ license: Apache-2.0
 score: 84
 confidence: high
 tested: true
-last_verified: 2026-07-29
+last_verified: 2026-12-04
 ---
 
 # OWASP ZAP — authorized dynamic application security testing
@@ -28,6 +28,7 @@ Use passive or baseline scans against owned or explicitly authorized preview and
 Do not scan systems without authorization. Do not run active scans against production by default. Do not treat a clean scan as proof that the application is secure.
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/zaproxy/zaproxy/blob/v2.17.0/LICENSE) · [upstream repository](https://github.com/zaproxy/zaproxy) · [upstream commit 2026-12-04](https://github.com/zaproxy/zaproxy/commit/c59b316f021dc68a9e733a0903721b7c05864ed8).
 - Canonical OWASP project and Apache-2.0 license `[V]`.
 - Exact evaluated release `v2.17.0` `[V]`.
 - Tranche 02 verified the exact container version without launching an active scan `[V]`.

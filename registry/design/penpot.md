@@ -13,7 +13,7 @@ license: MPL-2.0
 score: 80
 confidence: medium
 tested: false
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # Penpot — open-source design and prototyping platform
@@ -33,6 +33,7 @@ and dev handoff.
   (Phase 3 candidate) — Penpot is a full server deployment when self-hosted
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/penpot/penpot/blob/2.17.0/LICENSE) · [upstream repository](https://github.com/penpot/penpot) · [upstream commit 2026-12-04](https://github.com/penpot/penpot/commit/cba3f8d26cc1dd8e992d4b1821af0210f93bc9b3).
 - License MPL-2.0 `[V]` — repository (2026-07-23)
 - Latest 2.17.0, 2026-07-22; 84 releases, active `[V]` — repo page
 - Corporate maintainer: Kaleidos (the company behind Taiga) `[C]`

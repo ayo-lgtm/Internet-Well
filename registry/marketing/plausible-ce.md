@@ -13,7 +13,7 @@ license: AGPL-3.0-or-later (JS tracker snippet MIT)
 score: 81
 confidence: medium
 tested: false
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # Plausible CE — privacy-first, cookie-free web analytics
@@ -38,6 +38,7 @@ GDPR-friendly operation.
   requires Postgres + ClickHouse (real operational weight) `[V]` — CE repo
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/plausible/analytics/blob/v3.2.1/LICENSE.md) · [upstream repository](https://github.com/plausible/analytics) · [upstream commit 2026-12-03](https://github.com/plausible/analytics/commit/53c6ce3c476ad5816f1579106b27df4307680ee9).
 - Core license AGPL-3.0; tracker script MIT `[V]` — repository (2026-07-23)
 - Latest v3.2.1, 2026-05-15 `[V]`; CE deploy repo (plausible/community-
   edition) provides versioned compose files, MIT `[V]`

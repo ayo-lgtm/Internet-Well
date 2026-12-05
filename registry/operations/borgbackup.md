@@ -13,7 +13,7 @@ license: BSD-3-Clause
 score: 78
 confidence: medium
 tested: false
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # BorgBackup — deduplicated, compressed, encrypted backups
@@ -33,6 +33,7 @@ Borgmatic for declarative config.
 - Windows-first environments (support is limited) `[C]` — docs
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/borgbackup/borg/blob/1.4.5/LICENSE) · [upstream repository](https://github.com/borgbackup/borg) · [upstream commit 2026-12-04](https://github.com/borgbackup/borg/commit/28b1801dd5ebe6000525d5ea82b953a8795ee490).
 - License BSD-3-Clause `[V]` — PyPI metadata 1.4.5 (2026-07-23)
 - Long history, active maintenance, multiple maintainers `[C]` — repo
 - Widely packaged in distros `[C]`

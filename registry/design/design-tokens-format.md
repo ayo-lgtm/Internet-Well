@@ -13,7 +13,7 @@ license: W3C-20150513
 score: null
 confidence: high
 tested: not-applicable
-last_verified: 2026-08-30
+last_verified: 2026-12-04
 ---
 
 # Design Tokens Format Module — interoperable token exchange
@@ -36,6 +36,7 @@ tokens and groups, aliases/references, primitive and composite types, and the
 - To assume every transformer implements every 2025.10 feature
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. The 2025.10 final Community Group Report remains available under the stated W3C report terms. [2025.10 final report](https://www.designtokens.org/tr/2025.10/format/) · [source file reviewed](https://github.com/design-tokens/community-group/blob/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/LICENSE.md) · [upstream repository](https://github.com/design-tokens/community-group) · [upstream commit 2026-09-08](https://github.com/design-tokens/community-group/commit/882ebd6716abef9a46d8ef5fb12e82009d6cee2e).
 - Stable report published by the Design Tokens Community Group on
   2025-10-28 `[V]`
 - Official repository identifies itself as the specification source and was

@@ -8,6 +8,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "automation"))
 
 from founder_os_engine import detect_project, select_resources, load_catalog
+from verify_founder_os import CATALOG_ROLES
 
 
 class FounderOSEngineTests(unittest.TestCase):
@@ -18,10 +19,7 @@ class FounderOSEngineTests(unittest.TestCase):
         self.assertEqual(len(slugs), len(set(slugs)))
         for repo in repos:
             self.assertTrue(repo["capabilities"])
-            self.assertIn(repo["role"], {
-                "production-tool", "platform", "framework", "reference-implementation",
-                "agent-runtime", "research-tool", "first-party-fixture"
-            })
+            self.assertIn(repo["role"], CATALOG_ROLES)
 
     def test_detects_lexura_like_project_without_restoring_removed_features(self):
         with tempfile.TemporaryDirectory() as tmp:

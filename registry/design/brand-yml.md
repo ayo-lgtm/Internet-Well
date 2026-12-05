@@ -13,7 +13,7 @@ license: MIT
 score: 79
 confidence: medium
 tested: false
-last_verified: 2026-08-30
+last_verified: 2026-12-04
 ---
 
 # brand.yml — portable brand-guideline source
@@ -35,6 +35,7 @@ file; Quarto and Shiny are documented consumers `[M]`.
 - To invent missing brand decisions from an existing product without review
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/posit-dev/brand-yml/blob/6ec390fd4b741b550bd732254c8def90bf50c4a4/LICENSE.md) · [additional source](https://github.com/posit-dev/brand-yml/blob/py/v0.2.0/LICENSE.md) · [upstream repository](https://github.com/posit-dev/brand-yml) · [upstream commit 2026-09-23](https://github.com/posit-dev/brand-yml/commit/ffd9b0aec3ce75385abfb911907d2679479b9350).
 - Official Posit repository and documentation `[V]`
 - Release `py/v0.2.0` published 2026-05-21 at commit
   `6ec390fd4b741b550bd732254c8def90bf50c4a4` `[V]`

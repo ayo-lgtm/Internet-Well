@@ -13,7 +13,7 @@ license: MIT
 score: 87
 confidence: high
 tested: true
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # FastAPI — Python API framework with OpenAPI built in
@@ -33,6 +33,7 @@ scans) with zero extra work.
   batteries may fit better); CPU-bound work still needs workers `[I]`
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/fastapi/fastapi/blob/0.139.2/LICENSE) · [upstream repository](https://github.com/fastapi/fastapi) · [upstream commit 2026-12-03](https://github.com/fastapi/fastapi/commit/8e36534d99c08c75ee1cbaa76c2e902235bfe402).
 - License MIT `[V]` — PyPI metadata 0.139.2 (2026-07-23)
 - Published 2026-07-16; frequent releases `[V]` — PyPI history
 - Maintainer: Sebastián Ramírez (tiangolo) + team; high individual

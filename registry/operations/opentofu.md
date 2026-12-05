@@ -13,7 +13,7 @@ license: MPL-2.0
 score: 86
 confidence: high
 tested: true
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # OpenTofu — infrastructure as code (Terraform-compatible)
@@ -36,6 +36,7 @@ created after HashiCorp relicensed Terraform to the non-open-source BUSL
   territory; Phase 2)
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/opentofu/opentofu/blob/230349e959a44fb8eb7b83754f9d9b012f3bdb42/LICENSE) · [upstream repository](https://github.com/opentofu/opentofu) · [upstream commit 2026-12-03](https://github.com/opentofu/opentofu/commit/fdc841b6ecf776868828b45a7aa54296392f8379).
 - License MPL-2.0 `[V]` — repository license file (2026-07-23)
 - Latest release v1.12.5, 2026-07-21, commit 230349e `[V]` — Go module
   proxy metadata

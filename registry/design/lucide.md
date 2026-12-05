@@ -13,7 +13,7 @@ license: ISC AND MIT
 score: 84
 confidence: medium
 tested: false
-last_verified: 2026-08-30
+last_verified: 2026-12-04
 ---
 
 # Lucide — consistent open interface icons
@@ -35,6 +35,7 @@ for major web and native frameworks `[V]`.
 - To mix arbitrary icons from several families without visual review
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. The tagged license includes ISC terms and a separate MIT notice for Feather-derived icons. [source file reviewed](https://github.com/lucide-icons/lucide/blob/1.37.0/LICENSE) · [upstream repository](https://github.com/lucide-icons/lucide) · [upstream commit 2026-12-04](https://github.com/lucide-icons/lucide/commit/2f44fd7ca3943a86f73de4416ab316c8261eb232).
 - Official repository and documentation reviewed `[V]`
 - Release 1.37.0 published 2026-08-29 with downloadable icon/font assets `[V]`
 - Repository license is ISC; listed Feather-derived icons retain MIT notices

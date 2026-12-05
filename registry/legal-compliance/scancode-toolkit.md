@@ -13,7 +13,7 @@ license: Apache-2.0 AND CC-BY-4.0 (license/data files) per PyPI expression
 score: 82
 confidence: high
 tested: true
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # ScanCode Toolkit — license, copyright, and origin detection
@@ -36,6 +36,7 @@ actually shipping?" Feeds SBOM/attribution workflows.
   thorough audits)
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/aboutcode-org/scancode-toolkit/blob/v32.5.0/NOTICE) · [additional source](https://github.com/aboutcode-org/scancode-toolkit/blob/v32.5.0/apache-2.0.LICENSE) · [upstream repository](https://github.com/aboutcode-org/scancode-toolkit) · [upstream commit 2026-12-01](https://github.com/aboutcode-org/scancode-toolkit/commit/f86a744781a6bab3f4683294cc1f7ce296aa7777).
 - License expression `Apache-2.0 AND CC-BY-4.0 AND LicenseRef-scancode-*`
   `[V]` — PyPI metadata 32.5.0 (2026-07-23): code Apache-2.0, license
   reference data CC-BY-4.0

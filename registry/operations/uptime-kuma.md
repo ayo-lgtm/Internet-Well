@@ -13,7 +13,7 @@ license: MIT
 score: 78
 confidence: medium
 tested: false
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # Uptime Kuma — self-hosted uptime monitoring and status pages
@@ -33,6 +33,7 @@ replacement.
 - Multi-region synthetic monitoring guarantees (single-instance vantage)
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/louislam/uptime-kuma/blob/2.4.0/LICENSE) · [upstream repository](https://github.com/louislam/uptime-kuma) · [upstream commit 2026-12-04](https://github.com/louislam/uptime-kuma/commit/55afdf01c2d769fb874c1b96efb995bbce68bef5).
 - License MIT `[V]` — repository license indicator (2026-07-23)
 - Latest release 2.4.0, 2026-05-31; 7,100+ commits, active `[V]` — repo page
 - Maintainer concentration: project founded and led by Louis Lam;

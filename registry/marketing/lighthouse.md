@@ -13,7 +13,7 @@ license: Apache-2.0
 score: 88
 confidence: high
 tested: true
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # Lighthouse — automated performance, SEO, and accessibility audits
@@ -37,6 +37,7 @@ action, or in Chrome DevTools.
   Search Console/CrUX for launch decisions `[C]`
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/GoogleChrome/lighthouse/blob/v13.4.1/LICENSE) · [upstream repository](https://github.com/GoogleChrome/lighthouse) · [upstream commit 2026-12-04](https://github.com/GoogleChrome/lighthouse/commit/4997c65e25955a62e50a40dd4cfa63b43c01fe78).
 - License Apache-2.0 `[V]` — npm metadata 13.4.1 (2026-07-23)
 - Published 2026-07-20; steady cadence `[V]` — npm history
 - Corporate maintainer: Google Chrome team `[V]` — repo org

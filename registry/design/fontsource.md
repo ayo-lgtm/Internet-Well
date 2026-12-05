@@ -13,7 +13,7 @@ license: MIT (tooling; font licenses vary by package)
 score: 82
 confidence: medium
 tested: false
-last_verified: 2026-08-30
+last_verified: 2026-12-04
 ---
 
 # Fontsource — packaged self-hosted open fonts
@@ -33,6 +33,7 @@ styles, and variable-font options depending on the family `[M]`.
 - To omit local fallbacks, supported-script checks, or loading measurements
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/fontsource/fontsource/blob/core-v0.3.0/LICENSE) · [upstream repository](https://github.com/fontsource/fontsource) · [upstream commit 2026-11-28](https://github.com/fontsource/fontsource/commit/74ce9aa53f9ee26a215a48c67c6854c7e1a836de).
 - Official repository is active and MIT licensed for its software `[V]`
 - Latest repository release observed was core-v0.3.0, published 2026-07-26
   at commit `83e7147eefa88fa7de66336b81c96650fe62de6c` `[V]`

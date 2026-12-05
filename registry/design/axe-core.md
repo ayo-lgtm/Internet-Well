@@ -13,7 +13,7 @@ license: MPL-2.0
 score: 88
 confidence: high
 tested: true
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # axe-core — automated accessibility (WCAG) testing engine
@@ -34,6 +34,7 @@ Playwright/Cypress/Jest and browser devtools.
   from a clean axe run.
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/dequelabs/axe-core/blob/v4.12.1/LICENSE) · [upstream repository](https://github.com/dequelabs/axe-core) · [upstream commit 2026-12-04](https://github.com/dequelabs/axe-core/commit/2bd3ec7644555f7c0d075e300a9f512b6bf0c104).
 - License MPL-2.0 `[V]` — npm metadata 4.12.1 (2026-07-23)
 - Published 2026-06-10; steady release cadence `[V]` — npm history
 - Professional provenance: Deque Systems, an accessibility consultancy;

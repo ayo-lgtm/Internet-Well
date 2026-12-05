@@ -13,7 +13,7 @@ license: Apache-2.0
 score: 79
 confidence: high
 tested: true
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # checkdmarc — SPF/DMARC (and related DNS) validation
@@ -36,6 +36,7 @@ deliverability (the other half is sender reputation).
   selectors)
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/domainaware/checkdmarc/blob/5.17.3/LICENSE) · [upstream repository](https://github.com/domainaware/checkdmarc) · [upstream commit 2026-10-13](https://github.com/domainaware/checkdmarc/commit/733997542be5865dc95fcbc5362790433c771d08).
 - License Apache-2.0 `[V]` — PyPI metadata 5.17.3 (2026-07-23)
 - Published 2026-06-23; steady maintenance `[V]` — PyPI history
 - Maintainer: domainaware (author of parsedmarc, the companion DMARC

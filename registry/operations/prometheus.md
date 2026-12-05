@@ -13,7 +13,7 @@ license: Apache-2.0
 score: 88
 confidence: high
 tested: false
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # Prometheus — metrics collection, storage, and alerting
@@ -33,6 +33,7 @@ metrics; client libraries exist for every mainstream language.
 - Log aggregation or tracing (different tools; Phase 2)
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/prometheus/prometheus/blob/73ff57ce2b8161059ac7fe5188f03f1c3d22b29a/LICENSE) · [upstream repository](https://github.com/prometheus/prometheus) · [upstream commit 2026-12-04](https://github.com/prometheus/prometheus/commit/1eedadb42842171fc3d76b1c24b32cc7a7154eb7).
 - License Apache-2.0 `[V]` — repository (2026-07-23)
 - Latest release: Go proxy reports module v0.313.1 (= project release
   v3.13.1 under Prometheus's module-versioning convention), 2026-07-10,

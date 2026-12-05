@@ -13,7 +13,7 @@ license: MIT
 score: 88
 confidence: high
 tested: true
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # Ruff — Python linter and formatter
@@ -30,6 +30,7 @@ Black-compatible formatter — one tool replacing four.
 - Deep type checking (pair with mypy/pyright); non-Python code
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/astral-sh/ruff/blob/0.15.22/LICENSE) · [upstream repository](https://github.com/astral-sh/ruff) · [upstream commit 2026-12-04](https://github.com/astral-sh/ruff/commit/e88203b8bd50cd90c9909fa1179a928bd56b8352).
 - License MIT `[V]` — PyPI `license_expression: MIT` (2026-07-23)
 - Latest 0.15.22 published 2026-07-16; very frequent releases `[V]` — PyPI
 - Corporate maintainer: Astral (VC-funded tooling company; also uv) `[C]`

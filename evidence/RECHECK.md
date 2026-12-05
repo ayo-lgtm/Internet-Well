@@ -4,6 +4,23 @@ Open verification debts. Each item lists what could not be verified, why,
 and how to close it. Items closed in Phase 2 (2026-07-23) are moved to the
 log at the bottom.
 
+## 2026-12-04 source recheck
+
+All 70 overdue records received a review of their upstream identity,
+pinned source or publication, and license evidence where available. Each
+record links the sources used. The review date covers this source pass.
+Earlier sandbox results retain their original scope and date. Fresh
+execution tests, artifact signing checks, and a comprehensive advisory
+sweep are still separate work.
+
+- **PostgreSQL** is on hold for the historical 16.13 pin. The upstream
+  security release supersedes it. A replacement pin needs its own test.
+- **Grok Bot 0.18 Reconstructed** is on hold. The archived repository
+  has no confirmed license grant. Treat it as a reading reference.
+- **C4 Model, NIST AI RMF, and GitLab Handbook** now link primary
+  sources resolving the earlier licensing or publication questions.
+  GitLab publishes separate reuse terms for handbook content.
+
 ## Environment-blocked (retry from a less restricted environment)
 
 | Item | Affects | How to close |
@@ -11,7 +28,6 @@ log at the bottom.
 | OpenSSF Scorecard results | All approved tool entries | `api.scorecard.dev` and deps.dev unreachable in Phases 1–2 (network policy). Fetch scores; update Security findings per record. |
 | OSV/NVD CVE sweep | All approved entries | `api.osv.dev` unreachable. Partial substitute done via GitHub advisory pages for Grafana/Chatwoot/Uptime Kuma; complete the sweep per package. |
 | Release signing / provenance | trivy, syft, grype, gitleaks, restic, others | Release-asset downloads blocked. Verify cosign/SLSA artifacts. |
-| NIST AI RMF primary-source check | legal-compliance/nist-ai-rmf.md | nist.gov blocked; identifiers AI 100-1 / AI 600-1 corroborated but not primary-verified. Confirm at nist.gov and lift confidence to high. |
 | Fastlane execution test | launch-maintenance/fastlane.md | RubyGems unreachable; also needs store credentials for a real lane. Metadata-only validation so far. |
 
 ## Execution tests still deferred (Docker daemon unavailable in sandbox)
@@ -26,8 +42,6 @@ artifact and binaries were unfetchable — fully untested, see its record).
 - **Business Model Canvas**: license CC-BY-SA-3.0 corroborated via the
   official PDF's CC mark + usage page summaries; fetch
   strategyzer.com/legal/usage-of-our-tools directly to primary-verify.
-- **C4 Model**: CC-BY-4.0 corroborated (multiple sources); c4model.com
-  unreachable this pass — primary-verify the site's license statement.
 - **Metabase / EspoCRM / Documenso**: deployment execution tests (Docker
   daemon required). Documenso: also audit `packages/ee` license terms at
   the pin (directory existence verified 2026-07-23).

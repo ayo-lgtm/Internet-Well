@@ -13,7 +13,7 @@ license: Apache-2.0
 score: 86
 confidence: high
 tested: true
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # Syft — SBOM generation for images and filesystems
@@ -33,6 +33,7 @@ Pairs natively with Grype for vulnerability matching.
 - Deep license-compliance analysis of source code (use ScanCode Toolkit)
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/anchore/syft/blob/29fd7d0dec81cf03e0a1194a1985c7c893bb2396/LICENSE) · [upstream repository](https://github.com/anchore/syft) · [upstream commit 2026-12-03](https://github.com/anchore/syft/commit/ceba249724dfab75291e7c6efa4ffd166a18b39b).
 - License Apache-2.0 `[V]` — repository license indicator (2026-07-23)
 - Latest release v1.49.0, 2026-07-20, commit 29fd7d0 `[V]` — Go module
   proxy metadata (verifiable provenance)

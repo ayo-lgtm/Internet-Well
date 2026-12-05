@@ -13,7 +13,7 @@ license: AGPL-3.0-only
 score: 82
 confidence: medium
 tested: false
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # Renovate — automated dependency update PRs
@@ -41,6 +41,7 @@ core engine of post-launch dependency maintenance.
   your CI being genuinely trustworthy `[I]`
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/renovatebot/renovate/blob/43.278.3/license) · [upstream repository](https://github.com/renovatebot/renovate) · [upstream commit 2026-12-04](https://github.com/renovatebot/renovate/commit/97d0f9a94d24b711f310c990bdf63b2961aff2b7).
 - License AGPL-3.0-only `[V]` — npm metadata 43.278.3 (2026-07-23)
 - Published 2026-07-22; extremely high release cadence (multiple/day)
   `[V]` — npm history

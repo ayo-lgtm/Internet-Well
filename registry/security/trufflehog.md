@@ -13,7 +13,7 @@ license: AGPL-3.0-only
 score: 80
 confidence: high
 tested: true
-last_verified: 2026-07-29
+last_verified: 2026-12-04
 ---
 
 # TruffleHog — verified-secret investigation
@@ -28,6 +28,7 @@ Use as an additional high-confidence investigation layer when Gitleaks alone is 
 Do not enable live verification automatically on sensitive repositories. Do not treat a detection as proof that a credential is active, authorized, or exploitable.
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/trufflesecurity/trufflehog/blob/v3.95.2/LICENSE) · [upstream repository](https://github.com/trufflesecurity/trufflehog) · [upstream commit 2026-12-03](https://github.com/trufflesecurity/trufflehog/commit/85e305900fddb2c124ffb7134556943e841b3751).
 - Canonical repository and AGPL-3.0-only license `[V]`.
 - Exact evaluated release `v3.95.2` `[V]`.
 - Tranche 02 installed the exact pin and exercised safe CLI behavior with live verification disabled `[V]`.

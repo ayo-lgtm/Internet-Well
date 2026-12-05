@@ -13,7 +13,7 @@ license: Apache-2.0
 score: 85
 confidence: medium
 tested: false
-last_verified: 2026-07-23
+last_verified: 2026-12-04
 ---
 
 # ZAP — dynamic application security testing (DAST) proxy and scanner
@@ -38,6 +38,7 @@ Long-running former OWASP flagship project, now stewarded under Checkmarx
   configuration effort is higher)
 
 ## Evidence
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/zaproxy/zaproxy/blob/v2.17.0/LICENSE) · [upstream repository](https://github.com/zaproxy/zaproxy) · [upstream commit 2026-12-04](https://github.com/zaproxy/zaproxy/commit/c59b316f021dc68a9e733a0903721b7c05864ed8).
 - License Apache-2.0 `[V]` — repository license indicator (2026-07-23)
 - Latest release v2.17.0, 2025-12-15 `[V]` — repository releases page;
   release cadence is roughly 1–2 core releases/year with weekly add-on

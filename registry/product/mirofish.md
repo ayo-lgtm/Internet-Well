@@ -13,7 +13,7 @@ license: AGPL-3.0-only
 score: 62
 confidence: medium
 tested: false
-last_verified: 2026-07-29
+last_verified: 2026-12-04
 ---
 
 # MiroFish — multi-agent simulation reference implementation
@@ -57,6 +57,7 @@ multi-agent decision simulation. `[I]`
 
 ## Evidence
 
+- 2026-12-04 source recheck `[V]`. Checked the upstream repository and the recorded pin's source or license file. [source file reviewed](https://github.com/666ghj/MiroFish/blob/v0.1.2/LICENSE) · [upstream repository](https://github.com/666ghj/MiroFish) · [upstream commit 2026-10-01](https://github.com/666ghj/MiroFish/commit/7657031ac01184afe2cb220f5ee3545573b5e843).
 - `[V]` Official repository README at the pinned release describes graph
   building, environment setup, simulation, report generation, and interactive
   exploration.
