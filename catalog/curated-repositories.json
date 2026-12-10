@@ -2426,6 +2426,38 @@
    "readiness": "experimental",
    "risk": "low",
    "recommendation": "mcp-as-filesystem"
+  },
+  {
+   "slug": "Jakeschincariol/youtube-agent-skill",
+   "name": "YouTube Agent Skill",
+   "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+   "capabilities": [
+    "youtube",
+    "claude-skills",
+    "script-scoring",
+    "retention-analysis"
+   ],
+   "role": "tool",
+   "license": "MIT",
+   "readiness": "experimental",
+   "risk": "low",
+   "recommendation": "youtube-script-skill-pack"
+  },
+  {
+   "slug": "Leonxlnx/earshot",
+   "name": "Earshot",
+   "url": "https://github.com/Leonxlnx/earshot",
+   "capabilities": [
+    "sound-effects",
+    "audio-generation",
+    "coding-agents",
+    "cpu-only"
+   ],
+   "role": "tool",
+   "license": "MIT",
+   "readiness": "experimental",
+   "risk": "low",
+   "recommendation": "code-rendered-sfx"
   }
  ]
 }
