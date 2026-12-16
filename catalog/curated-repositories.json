@@ -2458,6 +2458,23 @@
    "readiness": "experimental",
    "risk": "low",
    "recommendation": "code-rendered-sfx"
+  },
+  {
+   "slug": "meta/meta-wearables-webapp",
+   "name": "Meta Wearables Web App AI Toolkit",
+   "url": "https://github.com/meta/meta-wearables-webapp",
+   "capabilities": [
+    "wearables",
+    "smart-glasses-webapps",
+    "claude-skills",
+    "webmcp",
+    "ui-quality-gate"
+   ],
+   "role": "tool",
+   "license": "BSD-3-Clause",
+   "readiness": "development",
+   "risk": "medium",
+   "recommendation": "meta-ray-ban-display-webapp-skills"
   }
  ]
 }
