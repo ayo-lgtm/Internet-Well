@@ -2034,7 +2034,7 @@
   },
   {
    "slug": "TheAlgorithms/Python",
-   "name": "The Algorithms \u2014 Python",
+   "name": "The Algorithms — Python",
    "url": "https://github.com/TheAlgorithms/Python",
    "capabilities": [
     "algorithms",
@@ -2413,7 +2413,7 @@
   },
   {
    "slug": "openai/mcpfs",
-   "name": "mcpfs \u2014 MCP Filesystem Tools",
+   "name": "mcpfs — MCP Filesystem Tools",
    "url": "https://github.com/openai/mcpfs",
    "capabilities": [
     "mcp",
@@ -2458,6 +2458,508 @@
    "readiness": "experimental",
    "risk": "low",
    "recommendation": "code-rendered-sfx"
+  },
+  {
+   "slug": "zhuyansen/awesome-claude-video-skills",
+   "name": "Awesome Claude Video Skills",
+   "url": "https://github.com/zhuyansen/awesome-claude-video-skills",
+   "capabilities": [
+    "video",
+    "claude-skills",
+    "curated-list"
+   ],
+   "role": "reference-implementation",
+   "license": "CC0-1.0",
+   "readiness": "reference",
+   "risk": "low",
+   "recommendation": "video-skills-index"
+  },
+  {
+   "slug": "LPengYang/MotionClone",
+   "name": "MotionClone",
+   "url": "https://github.com/LPengYang/MotionClone",
+   "capabilities": [
+    "video-generation",
+    "motion-cloning",
+    "research"
+   ],
+   "role": "research-tool",
+   "license": "unknown",
+   "readiness": "research",
+   "risk": "high-license",
+   "recommendation": "motion-cloning-research"
+  },
+  {
+   "slug": "kajisho5/ffmpeg-skill",
+   "name": "FFmpeg Skill",
+   "url": "https://github.com/kajisho5/ffmpeg-skill",
+   "capabilities": [
+    "video-editing",
+    "ffmpeg",
+    "claude-skills",
+    "mcp"
+   ],
+   "role": "tool",
+   "license": "MIT",
+   "readiness": "experimental",
+   "risk": "low",
+   "recommendation": "agent-video-editor"
+  },
+  {
+   "slug": "openai/whisper",
+   "name": "Whisper",
+   "url": "https://github.com/openai/whisper",
+   "capabilities": [
+    "speech-recognition",
+    "transcription",
+    "audio"
+   ],
+   "role": "library",
+   "license": "MIT",
+   "readiness": "production",
+   "risk": "low",
+   "recommendation": "local-transcription"
+  },
+  {
+   "slug": "AgriciDaniel/claude-shorts",
+   "name": "Claude Shorts",
+   "url": "https://github.com/AgriciDaniel/claude-shorts",
+   "capabilities": [
+    "shorts",
+    "video-editing",
+    "captions",
+    "claude-skills"
+   ],
+   "role": "tool",
+   "license": "MIT",
+   "readiness": "experimental",
+   "risk": "low",
+   "recommendation": "longform-to-shorts"
+  },
+  {
+   "slug": "kurbaitaev/ghost-editor",
+   "name": "Ghost Editor",
+   "url": "https://github.com/kurbaitaev/ghost-editor",
+   "capabilities": [
+    "video-editing",
+    "claude-skills"
+   ],
+   "role": "tool",
+   "license": "MIT",
+   "readiness": "experimental",
+   "risk": "low",
+   "recommendation": "claude-video-editing"
+  },
+  {
+   "slug": "heygen-com/hyperframes",
+   "name": "HyperFrames",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "capabilities": [
+    "video-editing",
+    "html-to-mp4",
+    "ai-video"
+   ],
+   "role": "platform",
+   "license": "Apache-2.0",
+   "readiness": "experimental",
+   "risk": "medium",
+   "recommendation": "html-video-rendering"
+  },
+  {
+   "slug": "iart-ai/motion-skills",
+   "name": "Motion Skills",
+   "url": "https://github.com/iart-ai/motion-skills",
+   "capabilities": [
+    "motion-graphics",
+    "animation",
+    "claude-skills"
+   ],
+   "role": "tool",
+   "license": "MIT",
+   "readiness": "experimental",
+   "risk": "low",
+   "recommendation": "motion-graphics-skills"
+  },
+  {
+   "slug": "CloudAI-X/threejs-skills",
+   "name": "Three.js Skills",
+   "url": "https://github.com/CloudAI-X/threejs-skills",
+   "capabilities": [
+    "threejs",
+    "3d",
+    "claude-skills"
+   ],
+   "role": "tool",
+   "license": "MIT",
+   "readiness": "experimental",
+   "risk": "low",
+   "recommendation": "threejs-skills"
+  },
+  {
+   "slug": "JamesDimachkie/make-the-film",
+   "name": "make-the-film",
+   "url": "https://github.com/JamesDimachkie/make-the-film",
+   "capabilities": [
+    "short-film",
+    "agent-skill",
+    "synced-sound"
+   ],
+   "role": "tool",
+   "license": "Apache-2.0",
+   "readiness": "experimental",
+   "risk": "low",
+   "recommendation": "code-only-short-film"
+  },
+  {
+   "slug": "Panniantong/Agent-Reach",
+   "name": "Agent-Reach",
+   "url": "https://github.com/Panniantong/Agent-Reach",
+   "capabilities": [
+    "web-scraping",
+    "social-search",
+    "cli"
+   ],
+   "role": "tool",
+   "license": "MIT",
+   "readiness": "experimental",
+   "risk": "high-session-access",
+   "recommendation": "agent-web-eyes-scraping-risk"
+  },
+  {
+   "slug": "higgsfield-ai/skills",
+   "name": "Higgsfield Skills",
+   "url": "https://github.com/higgsfield-ai/skills",
+   "capabilities": [
+    "virality-prediction",
+    "video",
+    "claude-plugin"
+   ],
+   "role": "tool",
+   "license": "MIT",
+   "readiness": "experimental",
+   "risk": "medium-data",
+   "recommendation": "virality-scoring-account-required"
+  },
+  {
+   "slug": "lemomo-ai/lemo-opuscar",
+   "name": "Lemo-Opuscar",
+   "url": "https://github.com/lemomo-ai/lemo-opuscar",
+   "capabilities": [
+    "film-styles",
+    "claude-code",
+    "code-video"
+   ],
+   "role": "tool",
+   "license": "MIT",
+   "readiness": "experimental",
+   "risk": "medium-license",
+   "recommendation": "film-style-toolbox"
+  },
+  {
+   "slug": "arjun988/blender-skills",
+   "name": "Blender Skills",
+   "url": "https://github.com/arjun988/blender-skills",
+   "capabilities": [
+    "blender",
+    "3d",
+    "claude-skills",
+    "mcp"
+   ],
+   "role": "tool",
+   "license": "MIT",
+   "readiness": "experimental",
+   "risk": "low",
+   "recommendation": "blender-agent-skills"
+  },
+  {
+   "slug": "QwenLM/Qwen-SVG",
+   "name": "Qwen-SVG",
+   "url": "https://github.com/QwenLM/Qwen-SVG",
+   "capabilities": [
+    "svg",
+    "generation",
+    "qwen"
+   ],
+   "role": "research-tool",
+   "license": "unknown",
+   "readiness": "research",
+   "risk": "high-license",
+   "recommendation": "svg-generation-research"
+  },
+  {
+   "slug": "everyinfra/seo-skills",
+   "name": "SEO Skills",
+   "url": "https://github.com/everyinfra/seo-skills",
+   "capabilities": [
+    "seo",
+    "agent-skills",
+    "search"
+   ],
+   "role": "tool",
+   "license": "Apache-2.0",
+   "readiness": "experimental",
+   "risk": "medium",
+   "recommendation": "seo-agent-skills"
+  },
+  {
+   "slug": "emilkowalski/skills",
+   "name": "Emil Kowalski Skills",
+   "url": "https://github.com/emilkowalski/skills",
+   "capabilities": [
+    "design",
+    "ui",
+    "agent-skills"
+   ],
+   "role": "tool",
+   "license": "MIT",
+   "readiness": "experimental",
+   "risk": "low",
+   "recommendation": "design-engineering-skills"
+  },
+  {
+   "slug": "govijr/terminal-phone",
+   "name": "terminal-phone",
+   "url": "https://github.com/govijr/terminal-phone",
+   "capabilities": [
+    "ios",
+    "iphone",
+    "terminal",
+    "automation"
+   ],
+   "role": "tool",
+   "license": "MIT",
+   "readiness": "experimental",
+   "risk": "medium-operational",
+   "recommendation": "iphone-in-terminal-mac-only"
+  },
+  {
+   "slug": "petergpt/cpp-3d-styles",
+   "name": "cpp-3d-styles",
+   "url": "https://github.com/petergpt/cpp-3d-styles",
+   "capabilities": [
+    "3d",
+    "animation-styles",
+    "cpp"
+   ],
+   "role": "reference-implementation",
+   "license": "MIT",
+   "readiness": "reference",
+   "risk": "low",
+   "recommendation": "3d-style-reference"
+  },
+  {
+   "slug": "machina-exm/machinas-ugc-studio",
+   "name": "Machina UGC Studio",
+   "url": "https://github.com/machina-exm/machinas-ugc-studio",
+   "capabilities": [
+    "ugc",
+    "video-production",
+    "agent-skills"
+   ],
+   "role": "tool",
+   "license": "MIT",
+   "readiness": "experimental",
+   "risk": "medium",
+   "recommendation": "local-ugc-studio-own-keys"
+  },
+  {
+   "slug": "wrong-nebula/sculta",
+   "name": "Sculta",
+   "url": "https://github.com/wrong-nebula/sculta",
+   "capabilities": [
+    "3d-modeling",
+    "rust",
+    "mcp",
+    "agents"
+   ],
+   "role": "tool",
+   "license": "GPL-3.0",
+   "readiness": "experimental",
+   "risk": "high-license",
+   "recommendation": "agent-3d-modeling-gpl"
+  },
+  {
+   "slug": "wrong-nebula/jolteon",
+   "name": "Jolteon",
+   "url": "https://github.com/wrong-nebula/jolteon",
+   "capabilities": [
+    "3d-renderer",
+    "rust",
+    "wasm"
+   ],
+   "role": "library",
+   "license": "MIT",
+   "readiness": "experimental",
+   "risk": "low",
+   "recommendation": "headless-3d-renderer"
+  },
+  {
+   "slug": "wrong-nebula/hullyeah",
+   "name": "Hullyeah",
+   "url": "https://github.com/wrong-nebula/hullyeah",
+   "capabilities": [
+    "mesh-conditioning",
+    "decimation",
+    "rust",
+    "wasm"
+   ],
+   "role": "library",
+   "license": "unknown",
+   "readiness": "experimental",
+   "risk": "high-license",
+   "recommendation": "mesh-conditioner-license-unclear"
+  },
+  {
+   "slug": "wrong-nebula/bonedry",
+   "name": "Bonedry",
+   "url": "https://github.com/wrong-nebula/bonedry",
+   "capabilities": [
+    "rigging",
+    "kinematics",
+    "procedural-animation"
+   ],
+   "role": "library",
+   "license": "MIT",
+   "readiness": "experimental",
+   "risk": "low",
+   "recommendation": "headless-rigging"
+  },
+  {
+   "slug": "shefq/blendrelay-mcp",
+   "name": "BlendRelay MCP",
+   "url": "https://github.com/shefq/blendrelay-mcp",
+   "capabilities": [
+    "blender",
+    "mcp",
+    "3d"
+   ],
+   "role": "tool",
+   "license": "MIT",
+   "readiness": "experimental",
+   "risk": "medium-autonomy",
+   "recommendation": "blender-mcp-bridge"
+  },
+  {
+   "slug": "DanielOu1208/stardive",
+   "name": "Stardive",
+   "url": "https://github.com/DanielOu1208/stardive",
+   "capabilities": [
+    "iphone",
+    "voice-agent",
+    "ios"
+   ],
+   "role": "agent-runtime",
+   "license": "Apache-2.0",
+   "readiness": "experimental",
+   "risk": "high-autonomy",
+   "recommendation": "iphone-voice-agent-experimental"
+  },
+  {
+   "slug": "cloudflare/security-audit-skill",
+   "name": "Cloudflare Security Audit Skill",
+   "url": "https://github.com/cloudflare/security-audit-skill",
+   "capabilities": [
+    "security-audit",
+    "agent-skill",
+    "verified-findings"
+   ],
+   "role": "tool",
+   "license": "MIT",
+   "readiness": "experimental",
+   "risk": "low",
+   "recommendation": "multi-phase-security-audit"
+  },
+  {
+   "slug": "lcy362/agnes-video-generator",
+   "name": "Agnes Video Generator",
+   "url": "https://github.com/lcy362/agnes-video-generator",
+   "capabilities": [
+    "video-generation",
+    "image-to-video",
+    "tts"
+   ],
+   "role": "tool",
+   "license": "MIT",
+   "readiness": "experimental",
+   "risk": "medium",
+   "recommendation": "free-tier-video-generator"
+  },
+  {
+   "slug": "ACE-Music/ACE-Step",
+   "name": "ACE-Step",
+   "url": "https://github.com/ACE-Music/ACE-Step",
+   "capabilities": [
+    "music-generation",
+    "local-model",
+    "audio"
+   ],
+   "role": "library",
+   "license": "Apache-2.0",
+   "readiness": "experimental",
+   "risk": "medium-model",
+   "recommendation": "local-music-generation"
+  },
+  {
+   "slug": "ACE-Music/ACE-Step-1.5",
+   "name": "ACE-Step 1.5",
+   "url": "https://github.com/ACE-Music/ACE-Step-1.5",
+   "capabilities": [
+    "music-generation",
+    "local-model",
+    "audio"
+   ],
+   "role": "library",
+   "license": "MIT",
+   "readiness": "experimental",
+   "risk": "medium-model",
+   "recommendation": "local-music-generation-v15"
+  },
+  {
+   "slug": "doorlessai/explainer-video",
+   "name": "Explainer Video",
+   "url": "https://github.com/doorlessai/explainer-video",
+   "capabilities": [
+    "explainer-video",
+    "threejs",
+    "templates",
+    "claude-skills"
+   ],
+   "role": "tool",
+   "license": "MIT",
+   "readiness": "experimental",
+   "risk": "medium-license",
+   "recommendation": "deterministic-explainer-templates"
+  },
+  {
+   "slug": "NVIDIA/NOCA",
+   "name": "NVIDIA NOCA",
+   "url": "https://github.com/NVIDIA/NOCA",
+   "capabilities": [
+    "computer-use",
+    "sandbox",
+    "policy-as-code",
+    "agents"
+   ],
+   "role": "agent-runtime",
+   "license": "Apache-2.0",
+   "readiness": "research",
+   "risk": "high-autonomy",
+   "recommendation": "governed-computer-agent-reference"
+  },
+  {
+   "slug": "RitOnchain/open-fable-alternatives",
+   "name": "Open Fable Alternatives",
+   "url": "https://github.com/RitOnchain/open-fable-alternatives",
+   "capabilities": [
+    "free-coding-tools",
+    "curated-list",
+    "agents"
+   ],
+   "role": "reference-implementation",
+   "license": "unknown",
+   "readiness": "reference",
+   "risk": "medium-license",
+   "recommendation": "free-coding-tools-index"
   }
  ]
 }
